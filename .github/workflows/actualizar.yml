@@ -1,0 +1,36 @@
+name: Actualizar datos de DBL
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # Se ejecuta solo todos los días a las 06:00 UTC
+  workflow_dispatch:     # Crea un botón para ejecutarlo a mano cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  extraer-datos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar archivos del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar navegador y librerías
+        run: |
+          pip install playwright beautifulsoup4
+          playwright install --with-deps chromium
+
+      - name: Ejecutar el script
+        run: python scraper.py
+
+      - name: Guardar data.json actualizado
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de datos" && git push)

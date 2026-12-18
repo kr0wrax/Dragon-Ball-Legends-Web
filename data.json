@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-17T12:18:59.372357+00:00",
+  "ultima_actualizacion": "2026-12-18T11:56:31.699975+00:00",
   "secciones": {
     "personajes": {
       "url": "https://dblegends.net/characters",
@@ -7,11 +7,11 @@
       "total_elementos": 722,
       "apis_detectadas": [
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=713",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=6c491f85-834c-4492-b90c-31da57c1771d&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=950",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=723",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=6c491f85-834c-4492-b90c-31da57c1771d&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=955",
           "status": 204
         },
         {
@@ -20,6 +20,27 @@
           "tipo_dato": "diccionario (claves: ['riskLevel'])",
           "muestra": {
             "riskLevel": "0"
+          }
+        },
+        {
+          "url": "https://rp.liadm.com/j?dtstmp=1797594993558&did=did-006r&se=e30&duid=1eb94f547b5a--01ma4g5mcgct18aatv0bycytaw&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&wpn=prebid&cd=.dblegends.net",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['bakers'])",
+          "muestra": {
+            "bakers": []
+          }
+        },
+        {
+          "url": "https://id.hadronid.net/v1/hadron.json?_it=amazon&partner_id=288&sync=0&domain=dblegends.net&url=https://dblegends.net/characters&v=06",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['base_id', 'guid', 'addr', 'domain', 'debug_info', 'hadron_id'])",
+          "muestra": {
+            "base_id": "cr80DWaZ323839393633333538330000",
+            "guid": "3WVetLHrcxx",
+            "addr": "172.212.229.175",
+            "domain": "dblegends.net",
+            "debug_info": {},
+            "hadron_id": "060ixe6j2g5989e9f9f9c99999b9e996666uom0wsqy646m6o6o6i66666g6m6600"
           }
         },
         {
@@ -42,26 +63,13 @@
           }
         },
         {
-          "url": "https://id.hadronid.net/v1/hadron.json?_it=amazon&partner_id=288&sync=0&domain=dblegends.net&url=https://dblegends.net/characters&v=06",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['base_id', 'guid', 'addr', 'domain', 'debug_info', 'hadron_id'])",
-          "muestra": {
-            "base_id": "cr80DWaZ353331323435313900000000",
-            "guid": "3WV4hxCpsKn",
-            "addr": "3.42.157.167",
-            "domain": "dblegends.net",
-            "debug_info": {},
-            "hadron_id": "060ixe6j2g59b9997989a9b979f66666666uom0wsqy6g6662646e6g626o000000"
-          }
-        },
-        {
           "url": "https://match.adsrvr.org/track/rid?ttd_pid=zwqtqe4&fmt=json&gdpr=0&domain=dblegends.net",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['TDID', 'TDID_LOOKUP', 'TDID_CREATED_AT'])",
           "muestra": {
-            "TDID": "f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904",
+            "TDID": "92b19d2d-208a-4d3e-890c-ed2c093fe6fb",
             "TDID_LOOKUP": "FALSE",
-            "TDID_CREATED_AT": "2026-12-17T12:19:01"
+            "TDID_CREATED_AT": "2026-12-18T11:56:33"
           }
         },
         {
@@ -70,16 +78,7 @@
           "tipo_dato": "diccionario (claves: ['TDID_LOOKUP', 'TDID_CREATED_AT'])",
           "muestra": {
             "TDID_LOOKUP": "FALSE",
-            "TDID_CREATED_AT": "2026-12-17T12:19:01"
-          }
-        },
-        {
-          "url": "https://seg.ad.gt/api/v2/segments?url=https%253A%252F%252Fdblegends.net%252Fcharacters&partner_id=288&tagger_id=b10f4cf811b6fb3ed77458d416fcb51b&au_id=AU1D-0100-001797509941-4TN3HK32-T92W",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['segments', 'cacheable'])",
-          "muestra": {
-            "segments": [],
-            "cacheable": true
+            "TDID_CREATED_AT": "2026-12-18T11:56:34"
           }
         },
         {
@@ -87,22 +86,10 @@
           "status": 200,
           "tipo_dato": "diccionario (claves: ['bundle', 'bidId', 'pixels'])",
           "muestra": {
-            "bundle": "Ts7wxl8lMkJaS3k0S0t4QWlma1V6VDNwbkZ3Tmx1dGM1alM3ZTQlMkJRTld0V1MxakVsT3hLRTNYYjlHbmd4UHZvQzl5STF4RUN1ZTdzSzFweHclMkJJdVdWWXdqN1JGdFZlWCUyRkVoVDhmJTJCZFNrJTJGcWolMkJhZWJLOWxvcnpscmdtamw2WFp6M01NdVBH",
-            "bidId": "RcyNPl9oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3cDdLWjMlMkZqUCUyQmxHeWpxS0lMdldrMEElM0QlM0Q",
+            "bundle": "_d0Hil8xem9pWmxyNVYxd2liaXliSHE4aTBKeGhsckJ1bFBRaG55bjJiTXg4UGZWVWwxYVdobmg0ZFVwaWtDc0RwNnNwcXkyTTV6U3FFc08lMkZCNVBPZVdRczdINiUyQmtBbzhTa3ZBa3olMkJ1dHFxNVgyUFBPZkdlSkVMdWxmbUJSbkNjTDUzYg",
+            "bidId": "BFjUIl94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFU3d3BZSkZwU0hPdnN1V042ODFEbDJRJTNEJTNE",
             "pixels": []
           }
-        },
-        {
-          "url": "https://rp.liadm.com/j?dtstmp=1797509941519&did=did-006r&se=e30&duid=1eb94f547b5a--01ma1z21rrkhtetwzsbbvwk1b0&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&wpn=prebid&cd=.dblegends.net",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['bakers'])",
-          "muestra": {
-            "bakers": []
-          }
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
         },
         {
           "url": "https://prebid.id5-tech.io/v1/config",
@@ -129,27 +116,66 @@
           }
         },
         {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509942027&to=0&aun=i2271_c2483_p9_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u3c6f03c7-740b-4b8f-8868-0748fe146117&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&tpl=https%3A%2F%2Fdblegends.net%2Fcharacters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fcharacters&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_c3578362-5b27-4938-89f5-5db195180265&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": null, \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/characters\", \"pvid\": \"0be63252-4d0e-4dc4-8770-00f4aecd1771\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed\\\"][style*=\\\"bottom: 0px\\\"][style*=..."
-        },
-        {
           "url": "https://lb.eu-1-id5-sync.com/lb/v1",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['lb', 'ttl'])",
           "muestra": {
-            "lb": "6szwK0H1cOzlJHoEA1Xc0A==",
+            "lb": "3fzprARlDv0qwnhmJE0ADw==",
             "ttl": 28800
           }
         },
         {
-          "url": "https://pb-ing-02.ccgateway.net/v1.0/parent/9ede8f49e1/engagement/trigger/page_visit",
+          "url": "https://lbs.eu-1-id5-sync.com/lbs/v1",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'update'])",
+          "tipo_dato": "diccionario (claves: ['lbs'])",
           "muestra": {
-            "id": "ea8cee48-dbe3-4afa-a763-d933ad595663",
-            "update": false
+            "lbs": "gSo870giVF2y536xtH/SfpFu2DjpJnXQIwJiB7W6YsA="
+          }
+        },
+        {
+          "url": "https://esp.rtbhouse.com/encrypt",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['status', 'message', 'segments'])",
+          "muestra": {
+            "status": "true",
+            "message": "5C0cRFwiuVoPGyiM9hJScHGz1++Qc2cSZ9zyT3rjJl6DOdLeaOA6FhiK7unyW594j179SinixCXpjhbah2g7pAzkIfNzuKkHM1+c8EfnolU16wC3q9ZlNjvNWKSlZGAFTsgbRT/1q9SRhNNs5WmpPP7JYrZQLU+OX8qNVuua5so=",
+            "segments": "1,2,3"
+          }
+        },
+        {
+          "url": "https://seg.ad.gt/api/v2/segments?url=https%253A%252F%252Fdblegends.net%252Fcharacters&partner_id=288&tagger_id=b10f4cf811b6fb3ed77458d416fcb51b&au_id=AU1D-0100-001797594994-QE38X9CV-N6XL",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['segments', 'cacheable'])",
+          "muestra": {
+            "segments": [],
+            "cacheable": true
+          }
+        },
+        {
+          "url": "https://id5-sync.com/gm/v3",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['generic', 'responses'])",
+          "muestra": "{\"generic\": {\"signature\": \"ID5_AjQh-WGKeMgwUPOKAtD57mqh0zN8aypZDTlZCLB7MmGyNy-CnHmNQJxXWi1F6gfcTPFVIKu_3ibvrXy0dsP6O4hHCojGRNhJJxqI7Gf2-uK8nLZlkyn9DWOvNOo25BtimMY_dXnBbYJFRYo_jf4bUUt1KC72tOXfDSBUAy72XZysr7i2NjY\", \"created_at\": \"2026-12-18T11:56:34.294Z\", \"id5_consent\": true, \"original_uid\": \"ID5*bFdFcoSlN5voIc8fcDBw486cArCcLgFQsFBsyXX0GWz__2slH3JaAAEBCmslH3IACa3NPj9YXGr3Iaaaxi7rJg\", \"universal_uid\": \"ID5*2gJdPGQXzsnFnd8M_e90JoYIH6eDDtWMjSG7Ws3SRzD__2slH3JaAAEBCmslH3IACa3Qot05U077YM69kVsSkg\", \"link_type\": 2, \"cascade_needed\": true, \"privacy\": {\"jurisdiction\": \"other\", \"id5_consent\": true}, \"ext..."
+        },
+        {
+          "url": "https://id5-sync.com/gm/v3",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['generic', 'responses'])",
+          "muestra": "{\"generic\": {\"signature\": \"ID5_AmrRz3rpQoBeGExvhFzkfWj5nIbNJ9xiAQwUcEW29g2gvDhis_zSbezwuQlqV5ar0pZOInlijpapmz4P611Gv8goUVYge4dSThqaUrkhE1ZzXZb7FLre2aXUy1KbaByhR4Qg7l3k_mz-NPNfVN8cjMqro5CYWlGLEjikDPwJSlJtouuIaJ8\", \"created_at\": \"2026-12-18T11:56:34.294Z\", \"id5_consent\": true, \"original_uid\": \"ID5*jztp2mfJGzMLTeO3k1xcSy3wLhh_Qi34UzxAYZaYNcT__2slH3JaAAEBCmslH3IACa19ptRFcUzPFFCv9JPRyQ\", \"universal_uid\": \"ID5*iOZ22Dbz5S2XefTorwtfwtTsNEPR6v5o38WQvp82bNT__2slH3JaAAEBCmslH3IACa1O2l64cn59rt8f8aBe8g\", \"link_type\": 2, \"cascade_needed\": true, \"privacy\": {\"jurisdiction\": \"other\", \"id5_consent\": true}, \"ext..."
+        },
+        {
+          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%2C57%3B55&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=BFjUIl94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFU3d3BZSkZwU0hPdnN1V042ODFEbDJRJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=76c58eda-9960-4910-8616-7484c824ef57%5E1%5E%5E%5E%5E%5E&eid_adserver.org=92b19d2d-208a-4d3e-890c-ed2c093fe6fb%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&rf=https%3A%2F%2Fdblegends.net%2Fcharacters&tg_v.iab=424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fcharacters&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&tk_flint=pbjs_lite_v11.58.0&x_source.tid=ud8f81fad-9124-4a55-9adf-a0e57bb5c344&l_pb_bid_id=6b907a93-8b55-4b45-9ce0-9f219c31081a%3Bf46ef29d-bba4-44b8-b0d6-8f11d4095d5a&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u51631138-0920-4d95-99a9-209dd6152b43%3Bu7e2af77c-c8d0-45d3-9768-947042932ca2&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.6488957099303315",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['status', 'account_id', 'site_id', 'zone_id', 'tracking', 'inventory', 'ads'])",
+          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/characters\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"62\", \"impression_id\": \"2eebeb55-3020-4d3d-a8ef-d61d99f7d7f4\"}, {\"..."
+        },
+        {
+          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1068588",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "muestra": {
+            "id": "4a0f9213-b22c-44c5-92d9-01b69b1ba48f",
+            "seatbid": []
           }
         },
         {
@@ -161,170 +187,202 @@
           }
         },
         {
-          "url": "https://lbs.eu-1-id5-sync.com/lbs/v1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['lbs'])",
-          "muestra": {
-            "lbs": "w6HBQhu7VtGB7WHcQSKv+PfCD9FNGkRiuRqRDbLVVGE="
-          }
-        },
-        {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509942027&to=0&aun=i2274_c2486_p7_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=uac424cf3-f58b-47e8-b104-9b969d352f3d&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&tpl=https%3A%2F%2Fdblegends.net%2Fcharacters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fcharacters&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta', 'thms'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": null, \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/characters\", \"pvid\": \"155a3b20-87d6-401a-860c-f0433b2833c0\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed\\\"][style*=\\\"bottom: 0px\\\"][style*=..."
-        },
-        {
           "url": "https://a.bids.ws/cookie_sync",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['status', 'bidder_status'])",
-          "muestra": "{\"status\": \"no_cookie\", \"bidder_status\": [{\"bidder\": \"bids\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://bids.ws/load-bids.html?iiq=1&gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7\", \"type\": \"iframe\"}}, {\"bidder\": \"ix\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://ssum-sec.casalemedia.com/usermatchredir?s=216020&gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&cb=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dix%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Di%26uid%3D\", \"type\": \"redirect\"}}, {\"bidder\": \"equativ\", \"..."
+          "muestra": "{\"status\": \"no_cookie\", \"bidder_status\": [{\"bidder\": \"bids\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://bids.ws/load-bids.html?iiq=1&gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7\", \"type\": \"iframe\"}}, {\"bidder\": \"triplelift\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://eb2.3lift.com/sync?gdpr=0&cmp_cs=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&redir=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Db%26uid%3D%24UID\", \"type\": \"iframe\"}}, {\"bidder\": \"ix\", \"no_cookie\": true, ..."
         },
         {
           "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
           "status": 200
         },
         {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1273918",
+          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
           "muestra": {
-            "id": "ec768ba9-c8dc-40d4-8664-1908001b71c2",
-            "seatbid": []
+            "id": "954e99a0-2446-4c55-97a1-6fab0ba3545f",
+            "seatbid": [],
+            "cur": "USD",
+            "nbr": 0,
+            "ext": {
+              "responsetimemillis": {
+                "rubicon": 34
+              },
+              "tmaxrequest": 2000,
+              "prebid": {
+                "auctiontimestamp": 1797594994658
+              }
+            }
           }
         },
         {
           "url": "https://a.bids.ws/openrtb2/auction",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": "{\"id\": \"57161832-a78d-47dc-be5b-8c8cb734fccf\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[1].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[1].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
+          "muestra": "{\"id\": \"6176319e-6a18-47ae-858a-f2a132b46e11\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[0].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[0].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
         },
         {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797594994705&to=0&aun=i2271_c2483_p5_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u1a2b9523-4930-4d84-8f17-fb365a566912&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&tpl=https%3A%2F%2Fdblegends.net%2Fcharacters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fcharacters&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://id5-sync.com/match?publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=313&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://x.bidswitch.net/sync?ssp=improve&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=191&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://us1rtb-user-sync.oneadtag.com/api/v2/sync/start?sid=timpusw&redirect=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D629%26external_user_id%3D%2..."
+          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta'])",
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_84665106-4273-468b-ade7-2d64806d00e6&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": null, \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/characters\", \"pvid\": \"02b3f614-ad20-43f8-989b-82e6ad7e2a2a\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed\\\"][style*=\\\"bottom: 0px\\\"][style*=..."
         },
         {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797594994705&to=0&aun=i2274_c2486_p8_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=uc91e00f3-4ec1-4871-a766-b651583a58fb&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fcharacters&tpl=https%3A%2F%2Fdblegends.net%2Fcharacters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fcharacters&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://track.adform.net/serving/cookie/match/?party=5&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=42&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://id5-sync.com/match?publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=313&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://cs.krushmedia.com/1d5446b3804a512e31c8d9904cc36330.gif?redir=https%3A%2F%2Fmatch%2E360yield%2Ecom%2Fmatch%3Fpublisher%5Fdsp%5Fid%3D604%26external..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://match.adsrvr.org/track/cmf/generic?ttd_pid=improve-digital&ttd_tpi=1&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=167&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://id5-sync.com/match?publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=313&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://creativecdn.com/cm-notify?pi=id&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=107&publisher_call..."
-        },
-        {
-          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "f32a871a-6c7c-4b94-bc77-847345099d0e",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "responsetimemillis": {
-                "rubicon": 89
-              },
-              "tmaxrequest": 2000,
-              "prebid": {
-                "auctiontimestamp": 1797509941975
-              }
-            }
-          }
-        },
-        {
-          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%3B55%2C57&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=RcyNPl9oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3cDdLWjMlMkZqUCUyQmxHeWpxS0lMdldrMEElM0QlM0Q%5E1%5E%5E%5E%5E%5E&eid_adserver.org=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&eid_pubcid.org=2062f41f-0eb9-42cf-b62a-23e2d1e6bc45%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fdblegends.net%2Fcharacters&tg_v.iab=424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fcharacters&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&tk_flint=pbjs_lite_v11.58.0&x_source.tid=u9c4dca71-dc47-48ab-9ea9-c354dec043c3&l_pb_bid_id=1f1fdd7f-4698-4c40-97f0-ef0aa1dba4d0%3Bea1672a7-2809-4b0f-9c3f-ae7837f542cc&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u24366551-0ecd-45c6-a5a3-799cc2488647%3Bubd925e6b-7ab0-482a-bf73-83024b303aaf&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.12666831099585707",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['status', 'account_id', 'site_id', 'zone_id', 'tracking', 'inventory', 'ads'])",
-          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/characters\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"10\", \"impression_id\": \"1ad2a9fe-1c12-48be-9c56-713a81cc5ad6\"}, {\"sta..."
-        },
-        {
-          "url": "https://id5-sync.com/gm/v3",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['generic', 'responses'])",
-          "muestra": "{\"generic\": {\"signature\": \"ID5_AspSR4NG75ux-HfOXr84tE1ZyPbhpqtVBzuXZkx5r5xR28AhViDdKqvU9IM8tnpVSDwhUwuqs2q0fbZcU0o0v8NU-3m3HGhyThlBKV4Ol10IUOHC3x38F51xOFzyHDloQJHx-hyjOgBXnA3BPSik96H2VeROiED9DXJ_pkQHrIPdi5rOMhA\", \"created_at\": \"2026-12-17T12:19:01.965Z\", \"id5_consent\": true, \"original_uid\": \"ID5*QyuQAA9erQQx9Bxfds7UEWlvGCJ5Ct0UIxBczuni1DT__2sj0zZaAAEBCmsj0zUACTzgZoxkvD5khR5gAqvMfQ\", \"universal_uid\": \"ID5*44nnGeECawerPzcGh4dHVRjTBIJ3wsXriLpUGalDdR3__2sj0zZaAAEBCmsj0zUACTz1s6tmkO0JrvhhMCr5aw\", \"link_type\": 2, \"cascade_needed\": true, \"privacy\": {\"jurisdiction\": \"other\", \"id5_consent\": true}, \"ext..."
+          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta', 'thms'])",
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_273cac45-05c1-4bea-b57d-6851fe253d08&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": null, \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/characters\", \"pvid\": \"fbaf319d-b3b9-44d7-b493-55db6bfe3737\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed\\\"][style*=\\\"bottom: 0px\\\"][style*=..."
         },
         {
           "url": "https://prebid.a-mo.net/a/c",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['r', 'p', 'x', 'am'])",
-          "muestra": "{\"r\": {}, \"p\": {\"hreq\": [\"https://usw1-sync.a-mo.net/isyn?__st=iframe&gdpr=0&us_privacy=1---&_e=TVAxoq1-KaibO0gXVZvq-GezQT7J00CVnpwPtAEtLn83bCxgxx2K_rIN5aK4_7PLvknGJvvOwZ7pLvGpIGS6okr4JHeoFd9l1XHX5zZ0ETN9nLMlIxQPyMyHPY7FFYWgfGIz0keoVZPSGG32zxEQ-BVj93O0-0kr3NtOBkXO480uvOTzpV804syg2V1FyBq31qqzI4GcuuT-5iuv1B4RBLocHNkWV192LFsa_93ol8AE9QhsIIozdWgmlmw_9IQ3F5LpQHaDGL7Z1Mes9aDcVQrS4Tf-Ly-4mC_9bkG2sK6V4ZoQpgglM-lXkSWHllVPlVIaHbJeWuICua8tYZRJCKZsKtwpiUmhOet9XXKWxkDUW1NgLZbpTtc2waLbnBujgN6CfOdmjYrM9ahRkQbSvpzACK0z0-GkSjRb3z1SRofx2yQyqqpoN2q3m0fvZTg77KCYpHVEW2je8TS_E92vYOWvzkr4mbCC6F_WBEhyPEre2xvlXguhrjoM..."
+          "muestra": "{\"r\": {}, \"p\": {\"hreq\": [\"https://use3-sync.a-mo.net/isyn?__st=iframe&gdpr=0&us_privacy=1---&_e=TVAxi1UHaV9otwoTAfe_aKxhGutobajNBIgNVTKnzWdhYWQkIUCsUkXndgRWsanei1P3pF5Usb49UaXLaDl8inQNpKlbMSl2kpTPTCPvyP3fPOPmcAOF4SP5DaQZwrq10gKrVHevMNtlTu-95lTT_yM0Js-5a89o-w6mBKA87ubhmLnVndXPxvRN0mrV2oqmeCe3UJ0Vl9omEYnNygBCObN1_3ooArj1UqN0Au2oIDyXwQ94ZFSnxdxKF1M3IKJ-RWtB5GKHdeQEHsfhmgTAKt4iVVNNM3jOoXZdfRdeD8kLzJ8aBUScOGbF3T8auA9WZHcqs4zLz_9OAg-dsNP64Cvi58BPOmdN9XDdOqxtArlic7U98ExZvINaX5oaeo8l6lUiC4xsKPh5lgdoKSfZEozAbQk7KFDCuZM4fotQQNUC0ACKs9QAjpR_trA9umrW3eccskGxx29T6dBj6aeZxqmU0QdViCcRxLF13Uj_lWLayFB6\", \"http..."
+        },
+        {
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
+          "status": 204
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://ib.adnxs.com/getuid?https://dsp.360yield.com/dsp_match/275?ssp=32&external_user_id=$UID&gdpr=0&gdpr_consent=&r=https%253A%252F%252Fib.adnxs.com%252Fsetuid%253Fentity%253D405%2526code%253D%257BDSP_USER_ID%257D&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=545&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://x.bidswitch.net/sync?ssp=improve&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=191&publisher_call_type=redirect&publisher_redirecturl=https://na-ic..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://creativecdn.com/cm-notify?pi=id&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=107&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://id5-sync.com/match?publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=313&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://match.adsrvr.org/track/cmf/generic?ttd_pid=improve-digital&ttd_tpi=1&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=167&publisher_call..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://id5-sync.com/match?publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=313&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://ws.rqtrk.eu/pushpull?pid=2f541c30-cb6b-40cc-961d-7f78f8b923dd&uid=39128636-385d-4347-9cb9-97a61787fba1&cb={CACHEBUSTER}&gdpr=0&gdpr_consent=&us_privacy=&src=www&type=100&return-unstable=true&g=1&redirect=https://ad.360yield.com/match?external_user_id=$BROWSER_ID&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=596&publisher_call_type=redi..."
         },
         {
           "url": "https://elb.the-ozone-project.com/openrtb2/auction",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'ext'])",
-          "muestra": "{\"id\": \"06f08881-9be3-4693-afda-8aeb7c0a7c89\", \"seatbid\": [{\"bid\": [{\"id\": \"20378047609334450836060\", \"impid\": \"88b6bb28-caf3-4751-ad56-a4b62a534cf9\", \"price\": 0.19448000000000001, \"adm\": \"<VAST version=\\\"4.3\\\"><Ad><Wrapper><Impression><![CDATA[https://tlx.3lift.com/s2s/notify?px=1&pr=0.221&ts=1797509942&aid=20378047609334450836060&ec=5989_89857_T30351497&n=GgDyAv0CCLamj9kGEhcyMDM3ODA0NzYwOTMzNDQ1MDgzNjA2MBgAIAEo5S4wgb4FQAFIBFADYBFoAHClniKQAYnBvA6YAaCnpA6gAdr1vg6oAQC4AQXAAd0ByAGLAvgBiwKAAt0BkQIAAAAAAADwP5kCtG6ET6DCxT%2BoAgCwAgHIAgTYAgD4Aqc1gAOABYgD4AOQAwCYAwCgAwGoAxKoAwu4AwDIAwDSAwk3NTg2OTE4OT..."
+          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
+          "muestra": {
+            "id": "baa631b1-2ecc-4213-bc23-1025291c4f4b",
+            "ext": {
+              "responsetimemillis": {
+                "smart": 264,
+                "improve": 21,
+                "rubiconiv": 87,
+                "inmobiv": 16,
+                "openx": 60,
+                "triplelift": 45,
+                "inmob": 18,
+                "riseiv": 13,
+                "appnexus": 97,
+                "tripleliftiv": 25,
+                "smartiv": 81,
+                "improveiv": 16,
+                "pubmaticiv": 19,
+                "onetag": 27,
+                "onetagiv": 26,
+                "ixiv": 19,
+                "openxiv": 39,
+                "rise": 21,
+                "rubicon": 120,
+                "xandriv": 82
+              },
+              "prebid": {}
+            }
+          }
         },
         {
           "url": "https://id5-sync.com/gm/v3",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['generic', 'responses'])",
-          "muestra": "{\"generic\": {\"signature\": \"ID5_AiQzdJuzt6ry7pAlRKqCe-juMt2u6tb8BW0J7-Rgr3PaSix5P35s8-oWXAfchWXSsZaxIdOGYh9Kax70PDWYmlMEOC4hR7qhpre8FPcOoXacRYJRHIOGcK1UcTuhbLzHqxEyu6MQvBU54NCKW57PfP7dbdt7vuhMri_BNC0rWjlrUQE_mOM\", \"created_at\": \"2026-12-17T12:19:01.965Z\", \"id5_consent\": true, \"original_uid\": \"ID5*9ZoZwbnvJMWHRZWewH9d0N_ekePPu1TVlaHVD19TXfX__2sj0zZaAAEBCmsj0zUACTx1d0n3wF4-2t5ZdjgWKw\", \"universal_uid\": \"ID5*Q7-7b0E0N3ELCWtwJ7EbI7jlWPTX9JmdKIwIbwl1KWv__2sj0zZaAAEBCmsj0zUACTx8IYwzZUqRaPf7Ef3OMQ\", \"link_type\": 2, \"cascade_needed\": true, \"privacy\": {\"jurisdiction\": \"other\", \"id5_consent\": true}, \"ext..."
+          "muestra": "{\"generic\": {\"signature\": \"ID5_AmwGUPhuhWhJqjRp1AuHKz8zmwaRvZ92j23-wgFCFYQWHsu55RsJRGyN4XpwshjAoTVP33TFK7WHaJYt_LN0s4_u7CozF8q3SKdFTndUlikYSiUoEncS3osx3cLO_lFQExhlfQoXuu-OxRhx31YV0TO4ZgYDRMgPsDBQPurQuUtArmMvY2A\", \"created_at\": \"2026-12-18T11:56:34.294Z\", \"id5_consent\": true, \"original_uid\": \"ID5*_P2a4hQP6At4ixCP4Jqvc1423SAMhN7AIPqzWeVexvz__2slH3NaAAEBCmslH3IACa3_Z0pleyNUOqg_8a9F3Q\", \"universal_uid\": \"ID5*ZJjIkNqNW2V7B0qgQ3XhijiSigs9lEAgM7su9nNI0pz__2slH3NaAAEBCmslH3IACa3BIhhtcoaakFY2hB0l1Q\", \"link_type\": 2, \"cascade_needed\": true, \"privacy\": {\"jurisdiction\": \"other\", \"id5_consent\": true}, \"ext..."
         },
         {
-          "url": "https://edge.venatusmedia.com/bidscape?tenantId=1&accountId=197&siteId=796&configId=2486&instanceId=4&executionCount=1&renderCount=1&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&previousPageSessionId=&rootPageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&pageSessionCount=0&navigationEventCount=0&cpm=0.1936&bidder=ozone&auctionId=0&size=728x90&source=auction&route=Adserver&aid=dfaeac43-c49f-4016-b0a8-4b4ac9796b32-1-oz-0&cid=2249:739692235&responseTime=405&u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1&cb=0f5d3373-a2e4-4445-ab84-f27e21c113ed",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&previousPageSessionId=&rootPageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&pageSessionCount=0&navigationEventCount=0&eventName=AD_INSTALLED&renderer=empty&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fcharacters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
-        },
-        {
-          "url": "https://prebid.vntsm.com/v1/vntsm/cache",
+          "url": "https://pb-ing-02.ccgateway.net/v1.0/parent/9ede8f49e1/engagement/trigger/page_visit",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['responses'])",
+          "tipo_dato": "diccionario (claves: ['id', 'update'])",
           "muestra": {
-            "responses": [
+            "id": "5fb0cd2f-f3db-4235-89b2-cf4e263a8c5e",
+            "update": false
+          }
+        },
+        {
+          "url": "https://cdn.prvk.io/prvk-websites/dblegends.net.json?v=1797594995528",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'domain', 'url', 'content_parent_css_selector', 'background_parent_css_selector', 'header_css_selectors', 'content_css_selectors', 'pushdown_content_parent_selector', 'selectors_with_color', 'clear_hybrid_banner'])",
+          "muestra": "{\"id\": 131, \"domain\": \"dblegends.net\", \"url\": \"https://dblegends.net/\", \"content_parent_css_selector\": \"body > main%0\", \"background_parent_css_selector\": \"body\", \"header_css_selectors\": \"body > nav;body>a:first-child\", \"content_css_selectors\": \"#content-container\", \"pushdown_content_parent_selector\": \"#content-container%0\", \"selectors_with_color\": null, \"clear_hybrid_banner\": true, \"available_in_dashboard\": 1, \"pages\": {}, \"self_destroy\": true, \"gam_adunit_id\": 22943429411, \"site_id\": \"796\", \"gam_adunit_path\": \"VM_6486e547fbd8b27ba52a5f88_dblegends_net\", \"gam_adunit_code\": \"VM_6486e547fbd8b27b..."
+        },
+        {
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
+          "status": 204
+        },
+        {
+          "url": "https://notifier-configs.airbrake.io/2020-06-18/config/391876/config.json?&notifier_name=airbrake-js%2Fbrowser&notifier_version=2.1.9&os=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&language=JavaScript",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['config_route', 'poll_sec', 'project_id', 'settings', 'updated_at'])",
+          "muestra": {
+            "config_route": "2020-06-18/config/391876/config.json",
+            "poll_sec": 0,
+            "project_id": 391876,
+            "settings": [
               {
-                "uuid": "17eceb2c-d48a-48a2-9558-f65609b9a837"
+                "enabled": true,
+                "endpoint": null,
+                "name": "apm"
+              },
+              {
+                "enabled": true,
+                "endpoint": null,
+                "name": "errors"
               }
-            ]
+            ],
+            "updated_at": 1643371935
           }
         },
         {
-          "url": "https://token.rubiconproject.com/khaos.json?gdpr=0&us_privacy=1YNN",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/impression?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Website%20Structure%20Parsed",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Assets%20Loaded",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Sections%20Created",
+          "status": 204
+        },
+        {
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=6c491f85-834c-4492-b90c-31da57c1771d&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=1&executionCount=1&renderCount=1&renderer=gam-direct&eventName=iab_viewable&delayTime=1542",
+          "status": 204
+        },
+        {
+          "url": "https://cs.media.net/cst?gdpr=0&cs=87&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&cid=8CUEHS6F9&chlog=0&ref=https%3A%2F%2Fdblegends.net%2F",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['c'])",
+          "tipo_dato": "diccionario (claves: ['consent', 'ext'])",
           "muestra": {
-            "c": 1
+            "consent": 1,
+            "ext": {
+              "ctc": "Des Moines",
+              "rc": "IA",
+              "cc": "US",
+              "coc": "NA"
+            }
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%201%25",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=6&executionCount=1&renderCount=1&renderer=tag-network&eventName=iab_viewable&delayTime=1289",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2274&configId=2486&instanceId=4&executionCount=1&renderCount=1&renderer=gam-prebid&eventName=iab_viewable&delayTime=1282&winType=rtb&bidder=ozone&cpm=0.191664&auctionId=0",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2274&configId=2486&instanceId=4&executionCount=1&renderCount=1&renderer=gam-prebid&eventName=gam_viewable&delayTime=1301&winType=rtb&bidder=ozone&cpm=0.191664&auctionId=0",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&previousPageSessionId=&rootPageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&pageSessionCount=0&navigationEventCount=0&eventName=NOTHING_TO_RENDER&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fcharacters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=1342&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&previousPageSessionId=&rootPageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&pageSessionCount=0&navigationEventCount=0&eventName=AD_ERROR&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fcharacters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=1343&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge&errorCode=303",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
@@ -334,165 +392,48 @@
         {
           "url": "https://ut.pubmatic.com/geo?pubid=159035",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&renderer=none&eventName=iab_viewable&isEmpty=1&delayTime=2379",
-          "status": 204
-        },
-        {
-          "url": "https://ads.yieldmo.com/pbsync?is=adptmx&gdpr=0&us_privacy=1---&redirectUri=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dyieldmo%26A%3Dbdf9b541-647a-475a-8f46-960fb8e42a52%26uid%3D%24UID",
+          "url": "https://ads.yieldmo.com/pbsync?is=adptmx&gdpr=0&us_privacy=1---&redirectUri=https%3A%2F%2Fuse3-sync.a-mo.net%2Fsetuid%3Fbidder%3Dyieldmo%26A%3De39340df-a8d5-4d12-b3bf-57b6c0c50271%26uid%3D%24UID",
           "status": 302
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=158810",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['c'])",
-          "muestra": {
-            "c": 1
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=0",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['c'])",
-          "muestra": {
-            "c": 1
-          }
-        },
-        {
-          "url": "https://id.a-mx.com/sync?tao=1&&uid=bdf9b541-647a-475a-8f46-960fb8e42a52",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['version', 'id'])",
-          "muestra": {
-            "version": "v3",
-            "id": "amx*3*bdf9b541-647a-475a-8f46-960fb8e42a52*f2c90d886aed6a969a656cd3767b21c0"
-          }
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['c'])",
-          "muestra": {
-            "c": 1
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=156423",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['c'])",
-          "muestra": {
-            "c": 1
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=156423",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=0",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
         },
         {
           "url": "https://ads.yieldmo.com/pbsync?gdpr=0&gdpr_consent=&is=rise&redirectUri=https%3A%2F%2Fcs.yellowblue.io%2Fcs%3Ffwrd%3D1%26aid%3D11584%26uid%3D%24UID&us_privacy=",
           "status": 302
         },
         {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
+          "url": "https://ut.pubmatic.com/geo?pubid=158810",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
             "c": 1
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=0",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
           }
         },
         {
           "url": "https://ut.pubmatic.com/geo?pubid=160295",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://id.a-mx.com/sync?tao=1&&uid=bdf9b541-647a-475a-8f46-960fb8e42a52",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['version', 'id'])",
-          "muestra": {
-            "version": "v3",
-            "id": "amx*3*bdf9b541-647a-475a-8f46-960fb8e42a52*f2c90d886aed6a969a656cd3767b21c0"
-          }
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=157743",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
-          "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
-          }
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
@@ -500,131 +441,120 @@
           }
         },
         {
-          "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=11.58.0&referrer=https%3A%2F%2Fdblegends.net%2Fcharacters&tmax=6000&gdpr=false",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%203s",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2010%25",
+          "status": 204
+        },
+        {
+          "url": "https://ut.pubmatic.com/geo?pubid=0",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['status'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "status": "no_bid"
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://ib.adnxs.com/openrtb2/prebidjs",
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id'])",
+          "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
-            "id": "739c51fa-9933-48e6-bce8-163b4288b1ee"
+            "c": 1
           }
         },
         {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1273918",
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
-            "id": "c35e2672-a904-4196-853f-61f543d63c79",
-            "seatbid": []
+            "c": 1
           }
         },
         {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "url": "https://ut.pubmatic.com/geo?pubid=156423",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://track.adform.net/serving/cookie/match/?party=5&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=42&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://ups.analytics.yahoo.com/ups/58927/cms\", \"https://cs.krushmedia.com/1d5446b3804a512e31c8d9904cc36330.gif?redir=https%3A%2F%2Fmatch%2E360yield%2Ecom%2Fmatch%3Fpublisher%5Fdsp%5Fid%3D604%26external%5Fuser%5Fid%3D%5BUID%5D&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=604&publisher_call_type=redirect&publisher_re..."
-        },
-        {
-          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "id": "1e04bcc7-e025-452b-9b38-03b8d11d70ad",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "responsetimemillis": {
-                "rubicon": 99
-              },
-              "tmaxrequest": 2000,
-              "prebid": {
-                "auctiontimestamp": 1797509958500
-              }
-            }
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://prebid.a-mo.net/a/c",
+          "url": "https://token.rubiconproject.com/khaos.json?us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
+          "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
-            "r": {},
-            "x": "_e=TVAxu1-n-LQO5nKdzyclyrGHBYdLEqjN0PagGyHSWf-3LNIPk3Un1ZBvGZDdn3uXc1gKFDlTVfp9hp7v8vs9wKubI-3ISdk1HYv39jmK0fB5pnd1W1oB8i-n6SlZ4cdlyyUG4irD5_B4y-w7I7b9OyRSYi-DYs_swHL7gxJD2585zzXolDSsanvqCTtHYTV5NCKdUWHIRXNMIKUhQ7dMfb8EPZpiBmxpiYeFD7R79Mo5A6edxX3fo08EBhql48aB1vAtEtsUd7kkFuXpm_ZX65vD2bty8AvLQQW1Vj0ec8lyJrAuhWUhIM8-exscPXnQ0LZ6w8FPyS52HFK_ZCYV3Nzd6XIs0bgxFuv8Id3_OISPmn2aidOG2NQ2HYuNKsIa2Kf79xr2Tdx3SKldIGKiRze-my_3zSYiLVdzog2tO6XiubMElS8W5VMfq4YXB1zg2C-aIAMwxBOWtDaYFlQoqPqqii0X6uKmkYUvhkKYzp5we00d",
-            "am": "bdf9b541-647a-475a-8f46-960fb8e42a52"
+            "c": 1
           }
         },
         {
-          "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
-          "status": 200
-        },
-        {
-          "url": "https://a.bids.ws/openrtb2/auction",
+          "url": "https://ut.pubmatic.com/geo?pubid=157743",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "id": "ce694bc8-3c4e-49f6-a036-166524fc05ff",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "warnings": {
-                "prebid": [
-                  {
-                    "code": 999,
-                    "message": "request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough"
-                  }
-                ]
-              },
-              "responsetimemillis": {
-                "criteo-s2s": 0,
-                "medianet-s2s": 0,
-                "rubicon-s2s": 0,
-                "equativ-s2s": 0,
-                "unruly-s2s": 0,
-                "triplelift-s2s": 0,
-                "inmobi-s2s": 0,
-                "openx-s2s": 0
-              },
-              "tmaxrequest": 1000,
-              "prebid": {
-                "auctiontimestamp": 1797509958500
-              }
-            }
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://elb.the-ozone-project.com/openrtb2/auction",
+          "url": "https://id.a-mx.com/sync?tao=1&&uid=e39340df-a8d5-4d12-b3bf-57b6c0c50271",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
+          "tipo_dato": "diccionario (claves: ['version', 'id'])",
           "muestra": {
-            "id": "fb42d3c9-060e-4285-97b6-8762b45abd99",
-            "ext": {
-              "responsetimemillis": {
-                "openxiv": 8,
-                "tripleliftiv": 46,
-                "improveiv": 70,
-                "xandriv": 26,
-                "rubiconiv": 158,
-                "riseiv": 25,
-                "pubmaticiv": 27,
-                "smartiv": 52,
-                "onetagiv": 62,
-                "inmobiv": 60,
-                "ixiv": 70
-              },
-              "prebid": {}
-            }
+            "version": "v3",
+            "id": "amx*3*e39340df-a8d5-4d12-b3bf-57b6c0c50271*1b6638b7ec4929b75e76873a343ea5e1"
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=2&renderCount=1&pageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&previousPageSessionId=&rootPageSessionId=7c0b6747-6e45-4d57-992c-f4c611eb75c0&pageSessionCount=0&navigationEventCount=0&eventName=AD_INSTALLED&renderer=empty&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fcharacters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=16978&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
+          "url": "https://id.a-mx.com/sync?tao=1&&uid=e39340df-a8d5-4d12-b3bf-57b6c0c50271",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['version', 'id'])",
+          "muestra": {
+            "version": "v3",
+            "id": "amx*3*e39340df-a8d5-4d12-b3bf-57b6c0c50271*1b6638b7ec4929b75e76873a343ea5e1"
+          }
+        },
+        {
+          "url": "https://id.a-mx.com/sync?tao=1&&uid=e39340df-a8d5-4d12-b3bf-57b6c0c50271",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['version', 'id'])",
+          "muestra": {
+            "version": "v3",
+            "id": "amx*3*e39340df-a8d5-4d12-b3bf-57b6c0c50271*1b6638b7ec4929b75e76873a343ea5e1"
+          }
+        },
+        {
+          "url": "https://id.a-mx.com/sync?tao=1&&uid=e39340df-a8d5-4d12-b3bf-57b6c0c50271",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['version', 'id'])",
+          "muestra": {
+            "version": "v3",
+            "id": "amx*3*e39340df-a8d5-4d12-b3bf-57b6c0c50271*1b6638b7ec4929b75e76873a343ea5e1"
+          }
+        },
+        {
+          "url": "https://ut.pubmatic.com/geo?pubid=0",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
+          "url": "https://ut.pubmatic.com/geo?pubid=0",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=4210dedf-ffe5-4452-a27d-3c6735bd63e8&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2025%25",
           "status": 204
         }
       ],
@@ -4244,7 +4174,7 @@
         "Characters - Dragon Ball Legends Database",
         "Spread the love!",
         "Disable Ad Block to help support the Dragon Ball Legends Database provide the content you enjoy!",
-        "00:18 / 02:37",
+        "00:17 / 02:37",
         "Skip Ad",
         "×",
         "/",
@@ -4274,11 +4204,11 @@
       "total_elementos": 951,
       "apis_detectadas": [
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=529",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=a87337c7-7f39-45e3-8666-d6293e28d40c&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=495",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=534",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=a87337c7-7f39-45e3-8666-d6293e28d40c&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=499",
           "status": 204
         },
         {
@@ -4301,33 +4231,25 @@
           }
         },
         {
-          "url": "https://id.hadronid.net/v1/hadron.json?_it=amazon&partner_id=288&sync=0&domain=dblegends.net&url=https://dblegends.net/equipment&v=06",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['base_id', 'guid', 'addr', 'domain', 'debug_info', 'hadron_id'])",
-          "muestra": {
-            "base_id": "cr80DWaZ353331323435313900000000",
-            "guid": "3WV4iSJXXKV",
-            "addr": "3.42.157.167",
-            "domain": "dblegends.net",
-            "debug_info": {},
-            "hadron_id": "060ixe6j2g59b9997989a9b979f66666666uom0wsqy6g6662646e6g626o000000"
-          }
-        },
-        {
           "url": "https://match.adsrvr.org/track/rid?ttd_pid=0fkciot&fmt=json&gdpr=1&gdpr_consent=DBABL~BVQqAAAAAg",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['TDID_LOOKUP', 'TDID_CREATED_AT'])",
           "muestra": {
             "TDID_LOOKUP": "FALSE",
-            "TDID_CREATED_AT": "2026-12-17T12:19:01"
+            "TDID_CREATED_AT": "2026-12-18T11:56:34"
           }
         },
         {
-          "url": "https://rp.liadm.com/j?dtstmp=1797509962281&did=did-006r&se=e30&duid=1eb94f547b5a--01ma1z21rrkhtetwzsbbvwk1b0&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fequipment&wpn=prebid&cd=.dblegends.net",
+          "url": "https://id.hadronid.net/v1/hadron.json?_it=amazon&partner_id=288&sync=0&domain=dblegends.net&url=https://dblegends.net/equipment&v=06",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['bakers'])",
+          "tipo_dato": "diccionario (claves: ['base_id', 'guid', 'addr', 'domain', 'debug_info', 'hadron_id'])",
           "muestra": {
-            "bakers": []
+            "base_id": "cr80DWaZ323839393633333538330000",
+            "guid": "3WVetoz81zj",
+            "addr": "172.212.229.175",
+            "domain": "dblegends.net",
+            "debug_info": {},
+            "hadron_id": "060ixe6j2g5989e9f9f9c99999b9e996666uom0wsqy646m6o6o6i66666g6m6600"
           }
         },
         {
@@ -4335,25 +4257,94 @@
           "status": 200,
           "tipo_dato": "diccionario (claves: ['id', 'update'])",
           "muestra": {
-            "id": "ea8cee48-dbe3-4afa-a763-d933ad595663",
+            "id": "5fb0cd2f-f3db-4235-89b2-cf4e263a8c5e",
             "update": false
           }
         },
         {
-          "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fdblegends.net%2F&domain=dblegends.net&bundle=Ts7wxl8lMkJaS3k0S0t4QWlma1V6VDNwbkZ3Tmx1dGM1alM3ZTQlMkJRTld0V1MxakVsT3hLRTNYYjlHbmd4UHZvQzl5STF4RUN1ZTdzSzFweHclMkJJdVdWWXdqN1JGdFZlWCUyRkVoVDhmJTJCZFNrJTJGcWolMkJhZWJLOWxvcnpscmdtamw2WFp6M01NdVBH&cw=1&lsw=1&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7",
+          "url": "https://rp.liadm.com/j?dtstmp=1797595013718&did=did-006r&se=e30&duid=1eb94f547b5a--01ma4g5mcgct18aatv0bycytaw&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fequipment&wpn=prebid&cd=.dblegends.net",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['bakers'])",
+          "muestra": {
+            "bakers": []
+          }
+        },
+        {
+          "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fdblegends.net%2F&domain=dblegends.net&bundle=_d0Hil8xem9pWmxyNVYxd2liaXliSHE4aTBKeGhsckJ1bFBRaG55bjJiTXg4UGZWVWwxYVdobmg0ZFVwaWtDc0RwNnNwcXkyTTV6U3FFc08lMkZCNVBPZVdRczdINiUyQmtBbzhTa3ZBa3olMkJ1dHFxNVgyUFBPZkdlSkVMdWxmbUJSbkNjTDUzYg&cw=1&lsw=1&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['bundle', 'bidId', 'pixels'])",
           "muestra": {
-            "bundle": "YfZaS18lMkJaS3k0S0t4QWlma1V6VDNwbkZ3TnZOVGx2OEVXN0tUUXZkZFZKUEVQVlJEUFklMkZmY0NjTGZjT3glMkZ4c3FrWmhtbHRiSTJVY3BCJTJGcW9heDVwenRwYmR4VG1kQkR2SkVab2VyUVV0T0VzUUYxbHVXajFrVFAwaU41ZWpuJTJGQWZjdTVBZU1VSEpWelpDbGE3eGZFcUlMcW9nJTNEJTNE",
-            "bidId": "wcI7K19oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3MCUyQnJDRGxOYjVwWWZjMFRQVDhhNWU0UGZmbXNPdFpQVVBpbHpOaFFDdUhBJTNE",
+            "bundle": "aJMwm18xem9pWmxyNVYxd2liaXliSHE4aTBISVpOOVAyUFFzNE5Gd3NmQ1dING9BdiUyRm5UU0dvWTNlajJnZlhFZHJRQnZMbWZSSVZZY25ZZHRXMyUyRmpTSFU4Y0Q4QXcyUUMyNEpOQSUyQlklMkJsQTlGU3FrJTJGRnhrQkJrQ253MWVzZHBOOWozRkZTWndMbUJxcyUyQkolMkZLRWxadktlN1VpdyUzRCUzRA",
+            "bidId": "DeIOsV94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFVwQVpReU5ONkVubWUlMkJKZmVHdWN1eFBNUFhQS3k5SjlGM1I2MW9RTWpReWclM0Q",
             "pixels": []
           }
         },
         {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509962519&to=0&id5Id=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw&id5IdLinkType=2&aun=i2271_c2483_p9_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u1b646ef4-f36e-42b4-b826-c3a2b94fe959&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fequipment&tpl=https%3A%2F%2Fdblegends.net%2Fequipment&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fequipment&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
+          "url": "https://a.bids.ws/cookie_sync",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['status', 'bidder_status'])",
+          "muestra": "{\"status\": \"ok\", \"bidder_status\": [{\"bidder\": \"appnexus\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://ib.adnxs.com/getuid?https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dappnexus%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Di%26uid%3D%24UID&gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7\", \"type\": \"redirect\"}}, {\"bidder\": \"openx\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://u.openx.net/w/1.0/cm?id=891039ac-a916-42bb-a651-4be9e3b201da&ph=a3aece0c-9e80-4316-8deb-faf804779bd1&gdpr=0&gdpr_consent=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&r=htt..."
+        },
+        {
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797595013810&to=0&id5Id=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw&id5IdLinkType=2&aun=i2271_c2483_p5_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=ue2f5c352-7ba3-4b45-826f-f09645f6d1f7&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fequipment&tpl=https%3A%2F%2Fdblegends.net%2Fequipment&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fequipment&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/equipment\", \"pvid\": \"08e270c1-b986-4de4-9392-9adecb360201\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed..."
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_273cac45-05c1-4bea-b57d-6851fe253d08&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_273cac45-05c1-4bea-b57d-6851fe253d08\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/equipment\", \"pvid\": \"e08c95de-62ef-4ff2-9842-70541e763d8a\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed..."
+        },
+        {
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797595013810&to=0&id5Id=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw&id5IdLinkType=2&aun=i2274_c2486_p8_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=ud8228469-c50f-454a-83f5-a7f18e59803f&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fequipment&tpl=https%3A%2F%2Fdblegends.net%2Fequipment&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fequipment&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta', 'thms'])",
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_273cac45-05c1-4bea-b57d-6851fe253d08&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_273cac45-05c1-4bea-b57d-6851fe253d08\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/equipment\", \"pvid\": \"fd7439fc-9423-4f54-bbd8-284e12a682f3\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed..."
+        },
+        {
+          "url": "https://a.bids.ws/openrtb2/auction",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
+          "muestra": "{\"id\": \"be4ae5d1-ad93-45e8-bcf8-51d3fd7e6e6d\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[0].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[0].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
+        },
+        {
+          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
+          "muestra": {
+            "id": "3f2dbe6f-ea14-4185-99e6-e0a9dd9b8586",
+            "seatbid": [],
+            "cur": "USD",
+            "nbr": 0,
+            "ext": {
+              "responsetimemillis": {
+                "rubicon": 55
+              },
+              "tmaxrequest": 2000,
+              "prebid": {
+                "auctiontimestamp": 1797595013761
+              }
+            }
+          }
+        },
+        {
+          "url": "https://prebid.a-mo.net/a/c",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
+          "muestra": {
+            "r": {},
+            "x": "_e=TVAxjwlqcXpZZqB4TmLNNWDSuTondd98jHSzV6tU9NxgJQ0CW7X_k4VPm9IWHCWew99EOXXHQELaPFfx-Xlp9n264AzPvBI0TZeYhslfuNaFxwWa2Rc0Hbq_tyPYU3o0L5iuFDqRSeCrQcl0db3WfF9ckZ2XApDQNq-oUhzC68KcNM4zKJrR36xb8Bxl0EfUBfBwtnXTMRJcF4g13GF-NZM-BmMZzmslymcuOQ2D5Nl582o9-JSdC_krAz9Xsyp3NcnXnhIGNrndBiK4HJqeUd3STvhTVeDpsyz-28pdfP5LPW_T3eg4-OWfFPx4nOAIXjJPsA5YHrZgQYGQTh-eIMorxs--EzRAW5fGanSA0krT2Vx3D4jDnruXo5YgjOWQExzVhZO5Ch50QNAIs3FUbnyjN5buVykmkrnSmj2y_syYKYymZRfgFOfw51NZrY865z7HVtoxYFLcqS_hGWzfHKefrNzZwU8iW_bZo2XA94SKrxk",
+            "am": "e39340df-a8d5-4d12-b3bf-57b6c0c50271"
+          }
+        },
+        {
+          "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
+          "status": 200
+        },
+        {
+          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1068588",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "muestra": {
+            "id": "298bd7ca-5cc0-47d3-b566-56820b177f49",
+            "seatbid": []
+          }
         },
         {
           "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=11.58.0&referrer=https%3A%2F%2Fdblegends.net%2Fequipment&tmax=6000&gdpr=false",
@@ -4364,172 +4355,134 @@
           }
         },
         {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1273918",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
-          "muestra": {
-            "id": "8e7d91a1-f1fb-45e2-82dd-8e933a41a316",
-            "seatbid": []
-          }
-        },
-        {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509962518&to=0&id5Id=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw&id5IdLinkType=2&aun=i2274_c2486_p7_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u27486cff-246f-4701-bbc0-73f25ee7dfe8&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fequipment&tpl=https%3A%2F%2Fdblegends.net%2Fequipment&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fequipment&ns=10240&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta', 'thms'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/equipment\", \"pvid\": \"1a755052-c6d4-49de-ad8f-5583fa993da0\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixed..."
-        },
-        {
-          "url": "https://a.bids.ws/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": "{\"id\": \"d8b1e552-dc3f-49be-b1ec-e4fd56030c5f\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[1].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[1].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
-        },
-        {
-          "url": "https://a.bids.ws/cookie_sync",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['status', 'bidder_status'])",
-          "muestra": "{\"status\": \"ok\", \"bidder_status\": [{\"bidder\": \"triplelift\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://eb2.3lift.com/sync?gdpr=0&cmp_cs=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&redir=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Db%26uid%3D%24UID\", \"type\": \"iframe\"}}, {\"bidder\": \"microsoft\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://ib.adnxs.com/getuid?https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dmicrosoft%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid..."
-        },
-        {
-          "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
-          "status": 200
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
-        },
-        {
-          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "4e5a197b-da7e-4a21-a5d0-f0e99b3843de",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "responsetimemillis": {
-                "rubicon": 91
-              },
-              "tmaxrequest": 2000,
-              "prebid": {
-                "auctiontimestamp": 1797509962460
-              }
-            }
-          }
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://dsp-service.admatic.de/users/sync?redir=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D562%26external_user_id%3D%24%7BUSER_ID%7D&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=562&publisher_call_type=redirect&publisher_redirecturl=https://ex-na-ice.360yield.com/match\", \"https://match.adsrvr.org/track/cmf/generic?ttd_pid=improve-digital&ttd_tpi=1&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=167&publisher_call_type=redirect&publisher_redirecturl=https://ex-na-ice.360yield.com/match\", ..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://ws.rqtrk.eu/pushpull?pid=2f541c30-cb6b-40cc-961d-7f78f8b923dd&uid=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&cb={CACHEBUSTER}&gdpr=0&gdpr_consent=&us_privacy=&src=www&type=100&return-unstable=true&g=1&redirect=https://ad.360yield.com/match?external_user_id=$BROWSER_ID&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=596&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://ups.analytics.yahoo.com/ups/58927/cms\", \"https://dsp-service.admatic.de/users/sync?redir=https%3A%2F%2Fmatch.360yield.c..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://creativecdn.com/cm-notify?pi=id&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=107&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://ws.rqtrk.eu/pushpull?pid=2f541c30-cb6b-40cc-961d-7f78f8b923dd&uid=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&cb={CACHEBUSTER}&gdpr=0&gdpr_consent=&us_privacy=&src=www&type=100&return-unstable=true&g=1&redirect=https://ad.360yield.com/match?external_user_id=$BROWSER_ID&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=596&publisher_c..."
-        },
-        {
-          "url": "https://prebid.a-mo.net/a/c",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
-          "muestra": {
-            "r": {},
-            "x": "_e=TVAxtgYmOxiPJAhArxZYHkFI8DRGGixNkf5K95Oz8z7s4htoRJbjpQ_a0MqkopYhJzwBs7XI7Jz7DScrQHu8ZqIapHaA14fhciIrvx5pxpsRgNMXq6aSaXeFY-oihc9QmlOmGTE2bLvGKNcxB2XjpFn7jaeGUTZ7XDDPF8eCyscCJBUSlErSRF760ITdOmw9wHZtw9s0fkOMatdJHFyIho9GcVF9j93S1h7rP6Xp8iaUrIJFzLOmh_Wo5oOMzW49lAHaXsfjS_Oyv5VRrVejmXiU9a5bclcEpFqEpL1Fs-_JIqJdCAlwGeyFkPkrODZzEw80lhVmPQnFlZvcPciS1id8UzsCIxNk-vFdMdRCK_uuH4Ob2rrvX-ck2-ZmSzw7F240o9AqI5U0wEuocn1B3DTimz4aXt2sp4rCX8mx9G_om6qh5K8H_QILcsJui2uAZJPIOBfhcur9Fe96eSM4h35RhZPPseHxSTMxB2g8I2dQz6Q",
-            "am": "bdf9b541-647a-475a-8f46-960fb8e42a52"
-          }
-        },
-        {
-          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%3B55%2C57&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=wcI7K19oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3MCUyQnJDRGxOYjVwWWZjMFRQVDhhNWU0UGZmbXNPdFpQVVBpbHpOaFFDdUhBJTNE%5E1%5E%5E%5E%5E%5E&eid_id5-sync.com=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=2062f41f-0eb9-42cf-b62a-23e2d1e6bc45%5E1%5E%5E%5E%5E%5E&eid_adserver.org=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&rf=https%3A%2F%2Fdblegends.net%2Fequipment&tg_v.iab=424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432%2C424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432%2C617%2C607%2C641%2C665%2C668%2C673&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fequipment&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&tk_flint=pbjs_lite_v11.58.0&x_source.tid=uf29455e3-632c-4410-9411-1b134fe7cb37&l_pb_bid_id=a826f7c2-4dab-4b2d-972f-b69d77c608f0%3B249252f5-b4db-440f-9802-82ed92683418&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=ubb017c07-409d-46ad-b793-adbb7c1e3bb4%3Bua0033d13-2eb0-4b0a-92f1-4d1b11fea0f9&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p9&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.05345500682360049",
+          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%2C57%3B55&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=DeIOsV94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFVwQVpReU5ONkVubWUlMkJKZmVHdWN1eFBNUFhQS3k5SjlGM1I2MW9RTWpReWclM0Q%5E1%5E%5E%5E%5E%5E&eid_id5-sync.com=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=76c58eda-9960-4910-8616-7484c824ef57%5E1%5E%5E%5E%5E%5E&eid_adserver.org=92b19d2d-208a-4d3e-890c-ed2c093fe6fb%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&rf=https%3A%2F%2Fdblegends.net%2Fequipment&tg_v.iab=424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432%2C424%2C439%2C437%2C443%2C440%2C448%2C445%2C455%2C422%2C706%2C710%2C745%2C738%2C432%2C617%2C607%2C641%2C665%2C668%2C673&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fequipment&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&tk_flint=pbjs_lite_v11.58.0&x_source.tid=u6a4f7c38-ec6b-442f-b62a-aa796a4b45b4&l_pb_bid_id=5d6839d2-9af7-43fe-a8f1-470043de427f%3B3d212d08-8829-4f78-b968-a3e43e110833&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u97b52194-5650-4bcc-9f3f-65d473e5af18%3Bu59f3416a-7ec3-4b61-bfb0-6e3b6418ba95&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.8618783189269492",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['status', 'account_id', 'site_id', 'zone_id', 'tracking', 'inventory', 'ads'])",
-          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p7\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/equipment\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"10\", \"impression_id\": \"774f9a62-3d0f-4474-8757-be83bf6c83c6\"}, {\"stat..."
+          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/equipment\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"62\", \"impression_id\": \"5f736ef6-6475-4ec5-8725-073af974c665\"}, {\"s..."
         },
         {
           "url": "https://elb.the-ozone-project.com/openrtb2/auction",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'ext'])",
-          "muestra": "{\"id\": \"98a17337-803c-497b-8c2a-7927aef5470d\", \"seatbid\": [{\"bid\": [{\"id\": \"2281438369584117207860\", \"impid\": \"20b4eab1-ac42-482a-bacd-1c7105d2010f\", \"price\": 0.0704, \"adm\": \"<script>document.createElement('IMG').src=\\\"https://tlx.3lift.com/s2s/notify?px=1&pr=0.08&ts=1797509962&aid=2281438369584117207860&ec=5563_66529_OPHS.bgXpsK6nK%2BscJA474C474&n=GoUEaHR0cHM6Ly93d3cuYmluZy5jb20vYXBpL3YyL21lZGlhdGlvbi90cmFja2luZz9kPVpNYVhNOVJXdE5YWWZlb3dHWnlMMUlXaXVNU2VUajBITzFoRnJRbURzQVNZak1DaVk5eU9vR0QzbmJ4OWowaS1YYW5USlU2bHdtX1hfTlVOdGZjODBaTkJMa29YOVl0b3FzY202X2Y4cG85LUhFZDJoeWRIdUlxTm1Ld0dlbVp5QkJRZnBRe..."
-        },
-        {
-          "url": "https://edge.venatusmedia.com/bidscape?tenantId=1&accountId=197&siteId=796&configId=2483&instanceId=6&executionCount=1&renderCount=1&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&cpm=0.37488&bidder=ozone&auctionId=0&size=970x250&source=auction&route=Adserver&aid=bd1b69a3-46f1-4c5a-af04-e809039d786a-0-oz-1&cid=5563_66529_OPHS.bgXpsK6nK+scJA474C474&responseTime=358&u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1&cb=e96e2569-84a3-4ab1-8cfd-39a92a00a390",
-          "status": 204
-        },
-        {
-          "url": "https://cs.media.net/cst?gdpr=0&cs=87&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&cid=8CUEHS6F9&chlog=0&ref=https%3A%2F%2Fdblegends.net%2F",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['consent', 'ext'])",
+          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
           "muestra": {
-            "consent": 1,
+            "id": "169d32f3-5b62-47bb-9891-57b188e06702",
             "ext": {
-              "ctc": "Boardman",
-              "rc": "OR",
-              "cc": "US",
-              "coc": "NA"
+              "responsetimemillis": {
+                "openxiv": 39,
+                "onetagiv": 27,
+                "rubiconiv": 88,
+                "inmob": 16,
+                "smart": 116,
+                "tripleliftiv": 46,
+                "improve": 35,
+                "improveiv": 19,
+                "openx": 50,
+                "appnexus": 91,
+                "inmobiv": 16,
+                "pubmaticiv": 21,
+                "onetag": 28,
+                "xandriv": 79,
+                "smartiv": 82,
+                "riseiv": 17,
+                "ixiv": 20,
+                "rubicon": 107,
+                "rise": 13,
+                "triplelift": 50
+              },
+              "prebid": {}
             }
           }
         },
         {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://tracker.iionads.com/sync?id=26&uid=39128636-385d-4347-9cb9-97a61787fba1&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fad.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D301%26external_user_id%3D%7BPLL_USER_ID%7D&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=641&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://go.affec.tv/i/63886d3155f992ad608ace30?af_mp=0&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=440&publisher_call_type=redirect&publisher_redirecturl=http..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://match.adsrvr.org/track/cmf/generic?ttd_pid=improve-digital&ttd_tpi=1&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=167&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://cs.krushmedia.com/1d5446b3804a512e31c8d9904cc36330.gif?redir=https%3A%2F%2Fmatch%2E360yield%2Ecom%2Fmatch%3Fpublisher%5Fdsp%5Fid%3D604%26external%5Fuser%5Fid%3D%5BUID%5D&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=604&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.3..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://dsp-service.admatic.de/users/sync?redir=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D562%26external_user_id%3D%24%7BUSER_ID%7D&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=562&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://cm.g.doubleclick.net/pixel?google_nid=improvedigital&google_cm&google_sc&google_hm=MzkxMjg2MzYtMzg1ZC00MzQ3LTljYjktOTdhNjE3ODdmYmEx&dsp_callback=0\", \"https://tracker.iionads.com/sync?id=26&uid=39128636-385d-4347-9cb9-97a61787fba1&gdpr=0&g..."
+        },
+        {
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
+          "status": 204
+        },
+        {
+          "url": "https://cdn.prvk.io/prvk-websites/dblegends.net.json?v=1797595014471",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'domain', 'url', 'content_parent_css_selector', 'background_parent_css_selector', 'header_css_selectors', 'content_css_selectors', 'pushdown_content_parent_selector', 'selectors_with_color', 'clear_hybrid_banner'])",
+          "muestra": "{\"id\": 131, \"domain\": \"dblegends.net\", \"url\": \"https://dblegends.net/\", \"content_parent_css_selector\": \"body > main%0\", \"background_parent_css_selector\": \"body\", \"header_css_selectors\": \"body > nav;body>a:first-child\", \"content_css_selectors\": \"#content-container\", \"pushdown_content_parent_selector\": \"#content-container%0\", \"selectors_with_color\": null, \"clear_hybrid_banner\": true, \"available_in_dashboard\": 1, \"pages\": {}, \"self_destroy\": true, \"gam_adunit_id\": 22943429411, \"site_id\": \"796\", \"gam_adunit_path\": \"VM_6486e547fbd8b27ba52a5f88_dblegends_net\", \"gam_adunit_code\": \"VM_6486e547fbd8b27b..."
+        },
+        {
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/impression?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Website%20Structure%20Parsed",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Sections%20Created",
+          "status": 204
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Assets%20Loaded",
+          "status": 204
+        },
+        {
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=a87337c7-7f39-45e3-8666-d6293e28d40c&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=1&executionCount=1&renderCount=1&renderer=gam-direct&eventName=iab_viewable&delayTime=1387",
+          "status": 204
+        },
+        {
           "url": "https://ut.pubmatic.com/geo?pubid=0",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=AD_INSTALLED&renderer=empty&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=6&executionCount=1&renderCount=1&renderer=gam-prebid&eventName=iab_viewable&delayTime=1424&winType=rtb&bidder=ozone&cpm=0.3711312&auctionId=0",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=6&executionCount=1&renderCount=1&renderer=gam-prebid&eventName=gam_viewable&delayTime=1437&winType=rtb&bidder=ozone&cpm=0.3711312&auctionId=0",
-          "status": 204
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=160295",
+          "url": "https://notifier-configs.airbrake.io/2020-06-18/config/391876/config.json?&notifier_name=airbrake-js%2Fbrowser&notifier_version=2.1.9&os=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&language=JavaScript",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['config_route', 'poll_sec', 'project_id', 'settings', 'updated_at'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "config_route": "2020-06-18/config/391876/config.json",
+            "poll_sec": 0,
+            "project_id": 391876,
+            "settings": [
+              {
+                "enabled": true,
+                "endpoint": null,
+                "name": "apm"
+              },
+              {
+                "enabled": true,
+                "endpoint": null,
+                "name": "errors"
+              }
+            ],
+            "updated_at": 1643371935
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=NOTHING_TO_RENDER&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=968&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%201%25",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=AD_ERROR&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=968&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge&errorCode=303",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=3761&configId=13187&instanceId=3&executionCount=1&renderCount=1&renderer=none&eventName=iab_viewable&isEmpty=1&delayTime=1990",
-          "status": 204
-        },
-        {
-          "url": "https://token.rubiconproject.com/khaos.json?gdpr=0&us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
+          "url": "https://token.rubiconproject.com/khaos.json?gdpr=0&us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
@@ -4539,170 +4492,31 @@
         {
           "url": "https://ut.pubmatic.com/geo?pubid=158810",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
           "url": "https://ut.pubmatic.com/geo?pubid=0",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://id.a-mx.com/sync?tao=1&&uid=bdf9b541-647a-475a-8f46-960fb8e42a52",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['version', 'id'])",
-          "muestra": {
-            "version": "v3",
-            "id": "amx*3*bdf9b541-647a-475a-8f46-960fb8e42a52*f2c90d886aed6a969a656cd3767b21c0"
-          }
-        },
-        {
-          "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=11.58.0&referrer=https%3A%2F%2Fdblegends.net%2Fequipment&tmax=6000&gdpr=false",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['status'])",
-          "muestra": {
-            "status": "no_bid"
-          }
-        },
-        {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1273918",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
-          "muestra": {
-            "id": "0f364921-ffd9-4dde-be14-aacad9d2e070",
-            "seatbid": []
-          }
-        },
-        {
-          "url": "https://a.bids.ws/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "f334594e-81b7-40ea-b79f-df1b33aae518",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "warnings": {
-                "prebid": [
-                  {
-                    "code": 999,
-                    "message": "request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough"
-                  }
-                ]
-              },
-              "responsetimemillis": {
-                "medianet-s2s": 0,
-                "criteo-s2s": 0,
-                "rubicon-s2s": 0,
-                "unruly-s2s": 0,
-                "equativ-s2s": 0,
-                "triplelift-s2s": 0,
-                "inmobi-s2s": 0,
-                "openx-s2s": 0
-              },
-              "tmaxrequest": 1000,
-              "prebid": {
-                "auctiontimestamp": 1797509979218
-              }
-            }
-          }
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://cm.g.doubleclick.net/pixel?google_nid=improve_digital_eb&google_hm=lpxNvqT9TrCABJsDCG-B3A&google_cm&dsp_callback=0&publisher_dsp_id=340\", \"https://dsp.360yield.com/dsp_match/275?ssp=76&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fimage2.pubmatic.com%2FAdServer%2FPug%3Fvcode%3Dbz0yJnR5cGU9MSZjb2RlPTM3MzUmdGw9MTI5NjAw%26piggybackCookie%3D%7BDSP_USER_ID%7D%0A&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=566&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://cm.g.doubleclick.net/pixel?goog..."
-        },
-        {
-          "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
-          "status": 200
-        },
-        {
-          "url": "https://prebid.a-mo.net/a/c",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
-          "muestra": {
-            "r": {},
-            "x": "_e=TVAx4X45ILL2fIUnpx5Tc0eKQWmuNPXNfCIBh_dDBwzdkkxZl-6iPHYf4UzGNc3kvxfg9O4r0226GZDIqtOVaCE0g8p7PbUS0VCDrdLKpGsQ1qoJ9E9SxTQsP_gZOein4ipPqdTqRUxbZg2H2zpNOhMccdXF_ppwvQzraK8ss5GuCojJO7cd_ce_VstrOnr3xJvPSWDIo3kq8J5CpJNqViT0CaKxi2nbdqDjzLJMUhVBZ8YpaC7KNJlq9CHWXEjGAFV1FSEaOBUhF0DKhxosXLlfmu7sJXsY5YxQrXhmCuMrb4TMF4qfDaSzaIpNsk2jNGSISJUqoRIrqZmRnJZY4o6E6D6vWlRrueAhRRoia5xXCaWMxU4oh96bjGof-RxNTJnEt4VRQwZATucMf7GXXYOtkAWRirum573LSSs6xGQLY4HSoL_vjmxWJn6X69s7P5tjVIO7ycnPrJgPV5JtG19qhkP1bV5T4YdkFyudAEo2Vpg",
-            "am": "bdf9b541-647a-475a-8f46-960fb8e42a52"
-          }
-        },
-        {
-          "url": "https://elb.the-ozone-project.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
-          "muestra": {
-            "id": "1c8fcab1-9bf9-4fed-aeeb-055c21a624df",
-            "ext": {
-              "responsetimemillis": {
-                "smartiv": 56,
-                "riseiv": 25,
-                "rubiconiv": 116,
-                "xandriv": 44,
-                "ixiv": 66,
-                "inmobiv": 74,
-                "improveiv": 103,
-                "onetagiv": 66,
-                "openxiv": 11,
-                "tripleliftiv": 41,
-                "pubmaticiv": 25
-              },
-              "prebid": {}
-            }
-          }
-        },
-        {
-          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "4d2d89be-a093-4adf-9fac-997a87f23f87",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "responsetimemillis": {
-                "rubicon": 88
-              },
-              "tmaxrequest": 2000,
-              "prebid": {
-                "auctiontimestamp": 1797509979218
-              }
-            }
-          }
-        },
-        {
-          "url": "https://edge.venatusmedia.com/bidscape?tenantId=1&accountId=197&siteId=796&configId=2486&instanceId=4&executionCount=2&renderCount=1&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&cpm=0.0704&bidder=ozone&auctionId=0&size=970x90&source=session&route=No-Adserver&aid=20b4eab1-ac42-482a-bacd-1c7105d2010f-0-oz-0&cid=5563_66529_OPHS.bgXpsK6nK+scJA474C474&responseTime=355&u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1&cb=2b7715c6-04ae-48a4-822f-93d8858e1d47",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%203s",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2010%25",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=2&renderCount=1&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=AD_INSTALLED&renderer=empty&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=16962&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2274&configId=2486&instanceId=4&executionCount=2&renderCount=2&renderer=prebid&eventName=iab_viewable&delayTime=1002&winType=rtb&bidder=ozone&cpm=0.06969600000000001&auctionId=0",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=2&renderCount=2&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=NOTHING_TO_RENDER&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=708&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
-        },
-        {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=3&executionCount=2&renderCount=2&pageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&previousPageSessionId=&rootPageSessionId=3d60548b-d1f3-4bb6-85d9-5957a61e3ca8&pageSessionCount=0&navigationEventCount=0&eventName=AD_ERROR&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fequipment&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=709&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge&errorCode=303",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=e30652e9-d926-4b07-b557-4541606e9974&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2025%25",
           "status": 204
         }
       ],
@@ -9467,10 +9281,6 @@
         "Equipment - Dragon Ball Legends Database",
         "Spread the love!",
         "Disable Ad Block to help support the Dragon Ball Legends Database provide the content you enjoy!",
-        "Vibroacoustic Relaxer Chair - 9RORX",
-        "Sponsored By",
-        "Extreme Kids World",
-        "Learn more",
         "00:18 / 02:37",
         "Skip Ad",
         "×",
@@ -9488,7 +9298,11 @@
         "Unique",
         "Gold",
         "Silver",
-        "Bronze"
+        "Bronze",
+        "Iron",
+        "Event",
+        "Awakened",
+        "Any"
       ]
     },
     "supporters": {
@@ -9497,11 +9311,11 @@
       "total_elementos": 23,
       "apis_detectadas": [
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=419",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=47d12544-d684-4336-90f5-83cc095cd674&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=607",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&geo=&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load&delayTime=413",
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=47d12544-d684-4336-90f5-83cc095cd674&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&eventName=page_load_detailed&delayTime=611",
           "status": 204
         },
         {
@@ -9529,7 +9343,7 @@
           "tipo_dato": "diccionario (claves: ['TDID_LOOKUP', 'TDID_CREATED_AT'])",
           "muestra": {
             "TDID_LOOKUP": "FALSE",
-            "TDID_CREATED_AT": "2026-12-17T12:19:01"
+            "TDID_CREATED_AT": "2026-12-18T11:56:34"
           }
         },
         {
@@ -9537,12 +9351,12 @@
           "status": 200,
           "tipo_dato": "diccionario (claves: ['base_id', 'guid', 'addr', 'domain', 'debug_info', 'hadron_id'])",
           "muestra": {
-            "base_id": "cr80DWaZ353331323435313900000000",
-            "guid": "3WV4iw1QoAt",
-            "addr": "3.42.157.167",
+            "base_id": "cr80DWaZ323839393633333538330000",
+            "guid": "3WVeuHT4jyg",
+            "addr": "172.212.229.175",
             "domain": "dblegends.net",
             "debug_info": {},
-            "hadron_id": "060ixe6j2g59b9997989a9b979f66666666uom0wsqy6g6662646e6g626o000000"
+            "hadron_id": "060ixe6j2g5989e9f9f9c99999b9e996666uom0wsqy646m6o6o6i66666g6m6600"
           }
         },
         {
@@ -9550,12 +9364,49 @@
           "status": 200,
           "tipo_dato": "diccionario (claves: ['id', 'update'])",
           "muestra": {
-            "id": "ea8cee48-dbe3-4afa-a763-d933ad595663",
+            "id": "5fb0cd2f-f3db-4235-89b2-cf4e263a8c5e",
             "update": false
           }
         },
         {
-          "url": "https://rp.liadm.com/j?dtstmp=1797509982803&did=did-006r&se=e30&duid=1eb94f547b5a--01ma1z21rrkhtetwzsbbvwk1b0&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&wpn=prebid&cd=.dblegends.net",
+          "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fdblegends.net%2F&domain=dblegends.net&bundle=aJMwm18xem9pWmxyNVYxd2liaXliSHE4aTBISVpOOVAyUFFzNE5Gd3NmQ1dING9BdiUyRm5UU0dvWTNlajJnZlhFZHJRQnZMbWZSSVZZY25ZZHRXMyUyRmpTSFU4Y0Q4QXcyUUMyNEpOQSUyQlklMkJsQTlGU3FrJTJGRnhrQkJrQ253MWVzZHBOOWozRkZTWndMbUJxcyUyQkolMkZLRWxadktlN1VpdyUzRCUzRA&cw=1&lsw=1&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['bundle', 'bidId', 'pixels'])",
+          "muestra": {
+            "bundle": "go0XDV8xem9pWmxyNVYxd2liaXliSHE4aTBETXU2Qm5VR0NHUkFlRUk0NWIxQlJxVkUxVmdldlJHJTJCYjF3d2dWMFhKYWE3RXdoNjMzNFFzSUV1MnhEblJDUWdNRFZoQW9BR0lFT0lHUzkwZmNpdlU2SVJWMlVaYjg4SHBVMHVrcEVoUEFIcVBTalZCVkR5TzY4bzBTelpWVFB0QSUzRCUzRA",
+            "bidId": "fJsIBl94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFVwQVpReU5ONkVubWUlMkJKZmVHdWN1eENtOUtadXZsbHdYaHo4ZE1pdE00NlUlM0Q",
+            "pixels": []
+          }
+        },
+        {
+          "url": "https://a.bids.ws/cookie_sync",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['status', 'bidder_status'])",
+          "muestra": "{\"status\": \"ok\", \"bidder_status\": [{\"bidder\": \"onetag\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://onetag-sys.com/usync/?redir=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Donetag%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Db%26uid%3D%24%7BUSER_TOKEN%7D&gdpr=0&gdpr_consent=&us_privacy=\", \"type\": \"iframe\"}}, {\"bidder\": \"richaudience\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://sync.richaudience.com/74889303289e27f327ad0c6de7be7264/?consentString=&r=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Drichaudience%26gdpr%3D0%26gdpr_consent%3D%26us_pri..."
+        },
+        {
+          "url": "https://a.bids.ws/openrtb2/auction",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
+          "muestra": "{\"id\": \"2916e112-34d4-4f50-85b2-dc498b46918b\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[0].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[0].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
+        },
+        {
+          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1068588",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "muestra": {
+            "id": "056a92b5-965a-4754-9d4d-c0003bcbc813",
+            "seatbid": []
+          }
+        },
+        {
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797595034147&to=0&id5Id=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw&id5IdLinkType=2&aun=i2271_c2483_p5_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u5f4b4863-2686-4384-b942-fc41da5b91f2&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&tpl=https%3A%2F%2Fdblegends.net%2Fsupporters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fsupporters&ns=9626&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta'])",
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_273cac45-05c1-4bea-b57d-6851fe253d08&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_273cac45-05c1-4bea-b57d-6851fe253d08\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/supporters\", \"pvid\": \"8acab0b4-a1df-4812-88fc-af6a9a5c951e\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixe..."
+        },
+        {
+          "url": "https://rp.liadm.com/j?dtstmp=1797595034167&did=did-006r&se=e30&duid=1eb94f547b5a--01ma4g5mcgct18aatv0bycytaw&tv=11.58.0&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&wpn=prebid&cd=.dblegends.net",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['bakers'])",
           "muestra": {
@@ -9563,34 +9414,19 @@
           }
         },
         {
-          "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fdblegends.net%2F&domain=dblegends.net&bundle=YfZaS18lMkJaS3k0S0t4QWlma1V6VDNwbkZ3TnZOVGx2OEVXN0tUUXZkZFZKUEVQVlJEUFklMkZmY0NjTGZjT3glMkZ4c3FrWmhtbHRiSTJVY3BCJTJGcW9heDVwenRwYmR4VG1kQkR2SkVab2VyUVV0T0VzUUYxbHVXajFrVFAwaU41ZWpuJTJGQWZjdTVBZU1VSEpWelpDbGE3eGZFcUlMcW9nJTNEJTNE&cw=1&lsw=1&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['bundle', 'bidId', 'pixels'])",
-          "muestra": {
-            "bundle": "iHujkF8lMkJaS3k0S0t4QWlma1V6VDNwbkZ3Tm1OOWpzOFZyQXd3OVdJZmlzb2M0YzJWTHFqNEJxa0hCM1ZDYnpyRmxDNUc0b1hUbENTZldnTzV2NHVncDNEMGglMkJ5dlJNZWJ3OVVGd1BTNFdqNmxKYlAlMkZGSSUyQldWNHR3TTNjVW5EaGxBbEtvVFZUUUZTajhrRzdVaSUyQnlsODhJV2VnJTNEJTNE",
-            "bidId": "tKYljV9oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3MCUyQnJDRGxOYjVwWWZjMFRQVDhhNWV3ZnloZjNtckJKMmglMkJWRmwxQVF5TGMlM0Q",
-            "pixels": []
-          }
-        },
-        {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509982916&to=0&id5Id=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw&id5IdLinkType=2&aun=i2271_c2483_p5_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=8&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=uf9c39fe3-06ae-48cf-83b3-3d5ce05fbcd0&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&tpl=https%3A%2F%2Fdblegends.net%2Fsupporters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fsupporters&ns=9626&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/supporters\", \"pvid\": \"ef452e77-9c62-4860-821c-cb6b3aa2503d\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixe..."
-        },
-        {
-          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797509982917&to=0&id5Id=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw&id5IdLinkType=2&aun=i2274_c2486_p8_0_0&tdid=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=u0cf7f050-3d76-4457-8871-cf5a6bd6ef77&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&tpl=https%3A%2F%2Fdblegends.net%2Fsupporters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fsupporters&ns=9626&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
+          "url": "https://g2.gumgum.com/hbid/imp?displaymanager=Prebid.js%20-%20gumgum&displaymanagerver=11.58.0&lt=1797595034148&to=0&id5Id=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw&id5IdLinkType=2&aun=i2274_c2486_p8_0_0&tdid=92b19d2d-208a-4d3e-890c-ed2c093fe6fb&gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&itype=site&clang=en&ccat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&t=snwbxnxb&pi=2&gdprApplies=0&gppString=DBABL~BVQqAAAAAg&gppSid=7&schain=1.0%2C1!venatus.com%2C6486e32050391f3e0427fa0e%2C1%2C%2C%2C&tId=ua08ff279-c47d-4828-9645-9f019857412e&vw=1280&vh=720&sw=1280&sh=720&pu=https%3A%2F%2Fdblegends.net%2Fsupporters&tpl=https%3A%2F%2Fdblegends.net%2Fsupporters&ce=true&dpr=1&jcsi=%7B%22t%22%3A0%2C%22rq%22%3A8%2C%22pbv%22%3A%2211.58.0%22%7D&ogu=https%3A%2F%2Fdblegends.net%2Fsupporters&ns=9626&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&sua=%7B%22source%22%3A1%2C%22platform%22%3A%7B%22brand%22%3A%22Windows%22%7D%2C%22browsers%22%3A%5B%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22HeadlessChrome%22%2C%22version%22%3A%5B%22160%22%5D%7D%2C%7B%22brand%22%3A%22Not)A%3BBrand%22%2C%22version%22%3A%5B%2299%22%5D%7D%5D%2C%22mobile%22%3A0%7D&dnt=0&lang=en",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['ad', 'pxs', 'dmppxs', 'pag', 'jcsi', 'meta', 'thms'])",
-          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_cdf7ccf2-82c3-4f97-9a6a-8a22b8f5d291\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/supporters\", \"pvid\": \"ae64fa8f-2c17-43e2-a705-504e2a516075\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixe..."
+          "muestra": "{\"ad\": {}, \"pxs\": {\"scr\": [{\"u\": \"https://id5-sync.com/s/441/9.gif?puid=u_273cac45-05c1-4bea-b57d-6851fe253d08&gdpr=0&gdpr_consent=\", \"t\": \"i\", \"i\": false}]}, \"dmppxs\": {\"qac\": \"p-00TsOkvHvnsZU\", \"liveramp\": true, \"quantcast\": true, \"partner_uuid\": \"u_273cac45-05c1-4bea-b57d-6851fe253d08\", \"labels\": \"Gaming.snwbxnxb.*_dblegends_net\"}, \"pag\": {\"t\": \"snwbxnxb\", \"pu\": \"https://dblegends.net/supporters\", \"pvid\": \"c965e7b4-9715-49df-a318-add65abc8df6\", \"js\": \"win.ggevents = win.ggevents || [];\\n const ads = document.querySelectorAll([\\n  '.mobile-horizontal-sticky',\\n  'span[style*=\\\"position: fixe..."
         },
         {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1068588",
+          "url": "https://prebid.a-mo.net/a/c",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
+          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
           "muestra": {
-            "id": "0aa02e07-0a90-4232-b52f-6ad9cce4d7b4",
-            "seatbid": []
+            "r": {},
+            "x": "_e=TVAxVDXD6Fo8GKLKR53Kv1M8oPMquGzyBqujUBLEUwfWTt2IhqN-buso71awSrOwZRmwYpJD65KynM1iEgs2wrusPAmsZefIJ1P0qAXBC9PK6F645mMAG1W7IqKPWpaJAiHpP5UJJ8U7Sm1WkZ9tMXzfHOHvKy8vyIumrur2ViiZpJC3FhLt-VhSpvkb0pd-mgTxtDVj4FvnA-xSCkfsYw7d_-uAI8nMNigpJhWq7Mt9yzxjGBp8p6oTP8JgNX1TlEeHhOgDnbJ0FicEYEqpkrrD-MlDLYSpBu2YDg7BiE0pj4EMG09Ky2aWyrkcAIpfPwGPD-g0JL_UsU1bamAxPHBhBJkKAbUQQucWoSi1ZB_m5SVuB8ceHbpaYVFqasmFYuAZ0nddjTvvclORVYmfT-oTkQzVc67L9LriYUhgdpQgakrpGuIafRuk-DJO7xXteim4noWVV5C5BhhTWQClfqIxx-WhxZWja4Pbc_yGFddV_gJ2",
+            "am": "e39340df-a8d5-4d12-b3bf-57b6c0c50271"
           }
         },
         {
@@ -9606,131 +9442,204 @@
           "status": 200
         },
         {
-          "url": "https://a.bids.ws/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": "{\"id\": \"7337ef28-10a6-4901-81b7-a5021378d7c0\", \"seatbid\": [], \"cur\": \"USD\", \"nbr\": 0, \"ext\": {\"warnings\": {\"prebid\": [{\"code\": 999, \"message\": \"request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[0].ext.prebid.bidder.rubicon-s2s was dropped with a reason: request.imp[0].ext.prebid.bidder.rubicon failed validation.\\n$: required property 'siteId' not found\\n$: required property 'zoneId' not found\\n$: required property 'accountId' not found\"}, {\"code\": 999, \"message\": \"WARNING: request.imp[2].ext.prebid.bidder.rubic..."
-        },
-        {
-          "url": "https://a.bids.ws/cookie_sync",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['status', 'bidder_status'])",
-          "muestra": "{\"status\": \"ok\", \"bidder_status\": [{\"bidder\": \"yahooAds\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://ups.analytics.yahoo.com/ups/58401/sync?redir=true&gdpr=0&gdpr_consent=\", \"type\": \"redirect\"}}, {\"bidder\": \"pubmatic\", \"no_cookie\": true, \"usersync\": {\"url\": \"https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&predirect=https%3A%2F%2Fa.bids.ws%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3DDBABL~BVQqAAAAAg%26gpp_sid%3D7%26f%3Db%26uid%3D\", \"type\": \"iframe\"}}, {\"bidder\": \"onetag\", \"no_cookie\": ..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://cm.g.doubleclick.net/pixel?google_nid=improvedigital&google_cm&google_sc&google_hm=OTY5YzRkYmUtYTRmZC00ZWIwLTgwMDQtOWIwMzA4NmY4MWRj&dsp_callback=0\", \"https://dsp.360yield.com/dsp_match/275?ssp=76&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fimage2.pubmatic.com%2FAdServer%2FPug%3Fvcode%3Dbz0yJnR5cGU9MSZjb2RlPTM3MzUmdGw9MTI5NjAw%26piggybackCookie%3D%7BDSP_USER_ID%7D%0A&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=566&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://creativecdn.com/cm-n..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://cm.g.doubleclick.net/pixel?google_nid=improvedigital&google_cm&google_sc&google_hm=OTY5YzRkYmUtYTRmZC00ZWIwLTgwMDQtOWIwMzA4NmY4MWRj&dsp_callback=0\", \"https://creativecdn.com/cm-notify?pi=id&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=107&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://ws.rqtrk.eu/pushpull?pid=2f541c30-cb6b-40cc-961d-7f78f8b923dd&uid=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&cb={CACHEBUSTER}&gdpr=0&gdpr_consent=&us_privacy=&src=www&type=100&return-unstable=true&g..."
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://ws.rqtrk.eu/pushpull?pid=2f541c30-cb6b-40cc-961d-7f78f8b923dd&uid=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&cb={CACHEBUSTER}&gdpr=0&gdpr_consent=&us_privacy=&src=www&type=100&return-unstable=true&g=1&redirect=https://ad.360yield.com/match?external_user_id=$BROWSER_ID&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=596&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://dsp.360yield.com/dsp_match/275?ssp=76&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fimage2.pubmatic.com%2FAdServer%2FPug%3Fvcode..."
-        },
-        {
           "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
           "muestra": {
-            "id": "03e51c84-db34-432b-8d2d-682aa94b53ee",
+            "id": "04f0d0af-c9d4-4d90-bdd9-9aded060f5fd",
             "seatbid": [],
             "cur": "USD",
             "nbr": 0,
             "ext": {
               "responsetimemillis": {
-                "rubicon": 105
+                "rubicon": 28
               },
               "tmaxrequest": 2000,
               "prebid": {
-                "auctiontimestamp": 1797509982897
+                "auctiontimestamp": 1797595034101
               }
             }
           }
         },
         {
-          "url": "https://prebid.a-mo.net/a/c",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
-          "muestra": {
-            "r": {},
-            "x": "_e=TVAxKnJ-xDpR1E8u6YSXFrLWvhVH7fHn7ZxHmpxeuKQwRx8AWXGtA4-KGml8Y9UCTubc_6OP96wqPztPTuu9IeL_kmbZYhthvzw4oGlF2dhdnuv69hSsIHVLPpEQUsVf-fGlczhB-fJb44429mSrGpHumJ-0wHaucEBOsmXJFjnzUdBwD4U48R28CjJJQLg4v9UB0MiXTfL_DwyFw1Y6srf6EznKdSR0HktPH4IHhWvR7kl4FxQLlhZpwqaa_Z1ROW5vNsGKlS_ORFX7CtSCsrJ3CVF6v0NTmTPhx7ZfwZosx2JwaUvKAgYZGqjyh2LAO2YqAbOmqLn_DoIFqNIhNzgZ0V67N_Z15J9HDqV_IHxzOo12VyL7v7TPjWc3Zhsno9XnKFidyA8u8guSmNJofxc_zW8aH044Y_k389Asm8FMa6xak3ep21ocIk537al6JW0BrjD7sg4dqLm6Zs_MSMto4a1dCJ2oT6dn7W5crXSzSzYp",
-            "am": "bdf9b541-647a-475a-8f46-960fb8e42a52"
-          }
-        },
-        {
-          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%2C57%3B55&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=tKYljV9oY2pUdVZ1SXlmUGVmVnlOdUN6OURsUWlJcW9HM09iQkhmNFE0T1QlMkJjYkNsMmolMkJON1dab2wlMkZrS1VMTjA0aHQ3MCUyQnJDRGxOYjVwWWZjMFRQVDhhNWV3ZnloZjNtckJKMmglMkJWRmwxQVF5TGMlM0Q%5E1%5E%5E%5E%5E%5E&eid_id5-sync.com=ID5*YCs3QmKgu1woneddBCWXDptx1Nn0YBWwCxiEQirhpUb__2sj0zZaAAEBCmsj0zUACTyRyDlGtQUKEPPcf_4otw%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=2062f41f-0eb9-42cf-b62a-23e2d1e6bc45%5E1%5E%5E%5E%5E%5E&eid_adserver.org=f94e9cc1-d0ac-44a8-afa9-d5ad8ed6c904%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&rf=https%3A%2F%2Fdblegends.net%2Fsupporters&tg_v.iab=448%2C445%2C455%2C422%2C424%2C439%2C437%2C443%2C440%2C706%2C710%2C745%2C738%2C617%2C607%2C641%2C665%2C668%2C673%2C432%2C448%2C445%2C455%2C422%2C424%2C439%2C437%2C443%2C440%2C706%2C710%2C745%2C738%2C617%2C607%2C641%2C665%2C668%2C673%2C432%2C256%2C243%2C659%2C657%2C719&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fsupporters&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&tk_flint=pbjs_lite_v11.58.0&x_source.tid=u7c46cca2-cdd8-4ec0-82ab-8d3460dc508f&l_pb_bid_id=1d623934-91f1-4a7f-ba80-9675e7684258%3Ba4be7b7f-f1aa-4538-b424-b19368102eed&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u630f4717-ddec-4cc3-aed2-2728894a5798%3Bu2f1796fa-e6fd-4f6f-971a-46c15d44306b&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.42109929483731745",
+          "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=13762&site_id=527682&zone_id=3194990&size_id=2&alt_size_ids=55%2C57%3B55&gdpr=0&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&rp_schain=1.0,1!venatus.com,6486e32050391f3e0427fa0e,1,,,&eid_criteo.com=fJsIBl94UVZkZkZ6Ymp5Wlo4NmpoVGVGNVNTJTJGNm10dUglMkY2aGxwJTJGa3Q2Y3BTalJvcGRsZUJNVWx0cmpkbEJ5aiUyQm5DWFVwQVpReU5ONkVubWUlMkJKZmVHdWN1eENtOUtadXZsbHdYaHo4ZE1pdE00NlUlM0Q%5E1%5E%5E%5E%5E%5E&eid_id5-sync.com=ID5*PqyPzoC5HDshMw3-GUGm1GKmzVVnoAd-aY9pqCl8lcL__2slH3JaAAEBCmslH3IACa2QOCgnei3cnpg1R5KTIw%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=76c58eda-9960-4910-8616-7484c824ef57%5E1%5E%5E%5E%5E%5E&eid_adserver.org=92b19d2d-208a-4d3e-890c-ed2c093fe6fb%5E1%5E%5Eadserver.org%5Eadserver.org%5E4%5ETDID&rf=https%3A%2F%2Fdblegends.net%2Fsupporters&tg_v.iab=448%2C445%2C455%2C422%2C424%2C439%2C437%2C443%2C440%2C706%2C710%2C745%2C738%2C617%2C607%2C641%2C665%2C668%2C673%2C432%2C448%2C445%2C455%2C422%2C424%2C439%2C437%2C443%2C440%2C706%2C710%2C745%2C738%2C617%2C607%2C641%2C665%2C668%2C673%2C432%2C256%2C243%2C659%2C657%2C719&tg_i.domain=dblegends.net&tg_i.page=https%3A%2F%2Fdblegends.net%2Fsupporters&tg_i.cat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.pagecat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.sectioncat=IAB9-30%2CIAB9-30%2CIAB9-30%2C680%2C683%2C686&tg_i.documentLang=en&tg_i.pbadslot=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&tk_flint=pbjs_lite_v11.58.0&x_source.tid=u2f9ca3c8-86f8-4b52-9077-7f6925b284cd&l_pb_bid_id=96f1e32a-dd39-474a-9857-179049126e8b%3B5c060ce4-8aca-4415-9114-a8624bcd6297&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u0de175bb-ba2e-4601-bb33-3960558d704c%3Bu926423fd-4eda-4255-8524-7a11a70bd270&p_gpid=%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5%3B%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_64893161bfa1fb234fb99d4a%23i2274_c2486_p8&m_ch_ua=%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22%3B%22Chromium%22%7Cv%3D%22160%22%2C%22HeadlessChrome%22%7Cv%3D%22160%22%2C%22Not)A%3BBrand%22%7Cv%3D%2299%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=2&rand=0.44272285632822594",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['status', 'account_id', 'site_id', 'zone_id', 'tracking', 'inventory', 'ads'])",
-          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/supporters\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"10\", \"impression_id\": \"5dde0050-c0eb-44b3-94c0-6ae996b1c89a\"}, {\"..."
-        },
-        {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
-          "status": 204
+          "muestra": "{\"status\": \"ok\", \"account_id\": 13762, \"site_id\": 527682, \"zone_id\": 3194990, \"tracking\": \"\", \"inventory\": {\"sectioncat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"pbadslot\": \"%2F21726375739%2FVM_6486e547fbd8b27ba52a5f88%2FVM_6489312c06ec8072c642eb5c_TO%23i2271_c2483_p5\", \"pagecat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\", \"page\": \"https://dblegends.net/supporters\", \"domain\": \"dblegends.net\", \"documentLang\": \"en\", \"cat\": \"IAB9-30,IAB9-30,IAB9-30,680,683,686\"}, \"ads\": [{\"status\": \"no-ads\", \"reason\": \"no-compatible-ads\", \"error_code\": \"62\", \"impression_id\": \"129ff1a5-5531-42bf-8ad7-d8ef7398866f\"}, {\"..."
         },
         {
           "url": "https://elb.the-ozone-project.com/openrtb2/auction",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'ext'])",
-          "muestra": "{\"id\": \"56a6384e-6043-4824-ad39-e4d3309faa41\", \"seatbid\": [{\"bid\": [{\"id\": \"18425565148611085847790\", \"impid\": \"87a6fe4c-71d1-46b0-8908-88d840a685c5\", \"price\": 0.1056, \"adm\": \"<script>document.createElement('IMG').src=\\\"https://tlx.3lift.com/s2s/notify?px=1&pr=0.12&ts=1797509982&aid=18425565148611085847790&ec=5563_66529_OPHS.bgXpsK6nK%2BscJA474C474&n=GpsEaHR0cHM6Ly93d3cuYmluZy5jb20vYXBpL3YyL21lZGlhdGlvbi90cmFja2luZz9kPXdxeWNOS2N3VmRheDJ0YWdsbTFmdzI0eGtJd1c3Njl3aGlvM0R4WXo1T09adTcxaFB6V3dQSWQzQnVlU0oyU0lENC11QnlDeWZIZkZJeHhEMjdjcV9ZeVJOa0cxMWcyLTJFbDg1elFaX2VfOE55a2NoM0xDeHE2ZWR5S1o1cVM3SENqOUt..."
-        },
-        {
-          "url": "https://ut.pubmatic.com/geo?pubid=0",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "id": "c93278bd-9a44-41b6-ae9b-43c7f4c296e6",
+            "ext": {
+              "responsetimemillis": {
+                "pubmaticiv": 19,
+                "triplelift": 21,
+                "rubicon": 115,
+                "rubiconiv": 88,
+                "tripleliftiv": 21,
+                "appnexus": 83,
+                "inmobiv": 17,
+                "xandriv": 82,
+                "smart": 91,
+                "rise": 16,
+                "openx": 42,
+                "onetagiv": 26,
+                "inmob": 17,
+                "riseiv": 16,
+                "onetag": 30,
+                "openxiv": 36,
+                "improveiv": 17,
+                "smartiv": 113,
+                "ixiv": 20,
+                "improve": 33
+              },
+              "prebid": {}
+            }
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://us1rtb-user-sync.oneadtag.com/api/v2/sync/start?sid=timpusw&redirect=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D629%26external_user_id%3D%24USER_ID&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=629&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://tracker.iionads.com/sync?id=26&uid=39128636-385d-4347-9cb9-97a61787fba1&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fad.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D301%26external_user_id%3D%7BPLL_USER_ID%7D&publisher_u..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://tracker.iionads.com/sync?id=26&uid=39128636-385d-4347-9cb9-97a61787fba1&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fad.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D301%26external_user_id%3D%7BPLL_USER_ID%7D&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=641&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://dsp-service.admatic.de/users/sync?redir=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D562%26external_user_id%3D%24%7BUSER_ID%7D&publisher_user_id=39128636-385d-43..."
+        },
+        {
+          "url": "https://ad.360yield.com/1012/pb?gzip=1",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['ext'])",
+          "muestra": "{\"ext\": {\"improvedigital\": {\"sync\": [\"https://us1rtb-user-sync.oneadtag.com/api/v2/sync/start?sid=timpusw&redirect=https%3A%2F%2Fmatch.360yield.com%2Fmatch%3Fpublisher_dsp_id%3D629%26external_user_id%3D%24USER_ID&publisher_user_id=39128636-385d-4347-9cb9-97a61787fba1&publisher_dsp_id=629&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match\", \"https://cm.g.doubleclick.net/pixel?google_nid=improvedigital&google_cm&google_sc&google_hm=MzkxMjg2MzYtMzg1ZC00MzQ3LTljYjktOTdhNjE3ODdmYmEx&dsp_callback=0\", \"https://dsp.360yield.com/dsp_match/275?ssp=76&gdpr=0&gdpr_consent..."
+        },
+        {
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=4&executionCount=1&renderCount=0&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&previousPageSessionId=&rootPageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&pageSessionCount=0&navigationEventCount=0&eventName=AD_INSTALLED&renderer=empty&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fsupporters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
-          "status": 204
+          "url": "https://cdn.prvk.io/prvk-websites/dblegends.net.json?v=1797595034862",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['id', 'domain', 'url', 'content_parent_css_selector', 'background_parent_css_selector', 'header_css_selectors', 'content_css_selectors', 'pushdown_content_parent_selector', 'selectors_with_color', 'clear_hybrid_banner'])",
+          "muestra": "{\"id\": 131, \"domain\": \"dblegends.net\", \"url\": \"https://dblegends.net/\", \"content_parent_css_selector\": \"body > main%0\", \"background_parent_css_selector\": \"body\", \"header_css_selectors\": \"body > nav;body>a:first-child\", \"content_css_selectors\": \"#content-container\", \"pushdown_content_parent_selector\": \"#content-container%0\", \"selectors_with_color\": null, \"clear_hybrid_banner\": true, \"available_in_dashboard\": 1, \"pages\": {}, \"self_destroy\": true, \"gam_adunit_id\": 22943429411, \"site_id\": \"796\", \"gam_adunit_path\": \"VM_6486e547fbd8b27ba52a5f88_dblegends_net\", \"gam_adunit_code\": \"VM_6486e547fbd8b27b..."
         },
         {
           "url": "https://ut.pubmatic.com/geo?pubid=160295",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=1&executionCount=1&renderCount=1&renderer=tag-network&eventName=iab_viewable&delayTime=1285",
+          "url": "https://edge.venatusmedia.com/placementscape?u=8e83fc7a-e63a-4cfb-b384-6793e111255b&c=1",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=4&executionCount=1&renderCount=1&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&previousPageSessionId=&rootPageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&pageSessionCount=0&navigationEventCount=0&eventName=NOTHING_TO_RENDER&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fsupporters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=891&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge",
+          "url": "https://ut.pubmatic.com/geo?pubid=0",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
+          "url": "https://hb.trustedstack.com/cst?gdpr=0&cs=87&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&cid=TS2Q14L8J&chlog=0&ref=https%3A%2F%2Fdblegends.net%2F",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['consent', 'ext'])",
+          "muestra": {
+            "consent": 1,
+            "ext": {
+              "ctc": "Dallas",
+              "rc": "TX",
+              "cc": "US",
+              "coc": "NA"
+            }
+          }
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/impression?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/video?tenantId=1&accountId=197&siteId=796&placementId=3761&configId=13187&instanceId=4&executionCount=1&renderCount=1&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&previousPageSessionId=&rootPageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&pageSessionCount=0&navigationEventCount=0&eventName=AD_ERROR&renderer=video_gam&auctionId=&cpm=&originalCPM=&bidder=&size=&url=https%3A%2F%2Fdblegends.net%2Fsupporters&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&winType=&placementType=video&placementName=video&pageId=&experimentId=0&experimentTemplateId=0&delayTime=891&abTags=liveIntentId&abTags=liveIntentId_enabledByTreatment&abTags=azerionedge&errorCode=303",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Website%20Structure%20Parsed",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/placementscape?u=f2bc655f-5c56-41f3-a2a1-763a765fddd1&c=1",
+          "url": "https://ads.yieldmo.com/pbsync?is=aax&gdpr=0&gdpr_consent=&us_privacy=&redirectUri=https%3A%2F%2Fhb.trustedstack.com%2Fcksync.php%3Fcs%3D61%26type%3Dyie%26ovsid%3D%24%7BUID%7D%26gdpr%3D0%26%0Agdpr_consent%3D%26us_privacy%3D",
+          "status": 302
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Sections%20Created",
           "status": 204
         },
         {
-          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=e858115f-a79c-4c02-a0be-79aa1cafc0a1&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=3761&configId=13187&instanceId=4&executionCount=1&renderCount=1&renderer=none&eventName=iab_viewable&isEmpty=1&delayTime=1973",
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/event?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Assets%20Loaded",
           "status": 204
         },
         {
-          "url": "https://token.rubiconproject.com/khaos.json?gdpr=0&us_privacy=1YNN&khaos=MXRJ0BI4-24-BLDC",
+          "url": "https://notifier-configs.airbrake.io/2020-06-18/config/391876/config.json?&notifier_name=airbrake-js%2Fbrowser&notifier_version=2.1.9&os=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F128.0.0.0%20Safari%2F537.36&language=JavaScript",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['config_route', 'poll_sec', 'project_id', 'settings', 'updated_at'])",
+          "muestra": {
+            "config_route": "2020-06-18/config/391876/config.json",
+            "poll_sec": 0,
+            "project_id": 391876,
+            "settings": [
+              {
+                "enabled": true,
+                "endpoint": null,
+                "name": "apm"
+              },
+              {
+                "enabled": true,
+                "endpoint": null,
+                "name": "errors"
+              }
+            ],
+            "updated_at": 1643371935
+          }
+        },
+        {
+          "url": "https://cs.media.net/cst?cs=61&usp_status=0&ckdel=0&usp_consent=1&gpp=DBABL~BVQqAAAAAg&gpp_sid=7&coppa=0&cid=8CU7ZVD55&chlog=0&ref=https%3A%2F%2Fhb.trustedstack.com%2F",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['consent', 'ext'])",
+          "muestra": {
+            "consent": 1,
+            "ext": {
+              "ctc": "Des Moines",
+              "rc": "IA",
+              "cc": "US",
+              "coc": "NA"
+            }
+          }
+        },
+        {
+          "url": "https://edge.venatusmedia.com/events?tenantId=1&accountId=197&siteId=796&pageId=&experimentId=0&experimentTemplateId=0&pageSessionId=47d12544-d684-4336-90f5-83cc095cd674&geo=US&device=desktop&isBot=0&adblocker=0&adblockProvider=&adblockProviderDetection=0&adblockProviderAcceptance=0&placementId=2271&configId=2483&instanceId=1&executionCount=1&renderCount=1&renderer=gam-direct&eventName=iab_viewable&delayTime=1422",
+          "status": 204
+        },
+        {
+          "url": "https://ut.pubmatic.com/geo?pubid=164187",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%201%25",
+          "status": 204
+        },
+        {
+          "url": "https://token.rubiconproject.com/khaos.json?gdpr=0&us_privacy=1YNN&khaos=MXSXNAFS-1S-UUG",
           "status": 200,
           "tipo_dato": "diccionario (claves: ['c'])",
           "muestra": {
@@ -9738,138 +9647,34 @@
           }
         },
         {
+          "url": "https://ut.pubmatic.com/geo?pubid=158810",
+          "status": 200,
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
+          "muestra": {
+            "cc": "US",
+            "sc": "ia"
+          }
+        },
+        {
           "url": "https://ut.pubmatic.com/geo?pubid=0",
           "status": 200,
-          "tipo_dato": "diccionario (claves: ['cc', 'sc', 'gc'])",
+          "tipo_dato": "diccionario (claves: ['cc', 'sc'])",
           "muestra": {
-            "cc": "IE",
-            "sc": "d",
-            "gc": 1
+            "cc": "US",
+            "sc": "ia"
           }
         },
         {
-          "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=11.58.0&referrer=https%3A%2F%2Fdblegends.net%2Fsupporters&tmax=6000&gdpr=false",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['status'])",
-          "muestra": {
-            "status": "no_bid"
-          }
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%203s",
+          "status": 204
         },
         {
-          "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=1273918",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid'])",
-          "muestra": {
-            "id": "ea0fd8ac-638f-44df-b632-e09022038f0d",
-            "seatbid": []
-          }
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2010%25",
+          "status": 204
         },
         {
-          "url": "https://a.bids.ws/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "4fccae05-6a16-45d4-b394-2c97838a0739",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "warnings": {
-                "prebid": [
-                  {
-                    "code": 999,
-                    "message": "request.ext.prebid.aliases.sharethrough-s2s refers to disabled bidder: sharethrough"
-                  }
-                ]
-              },
-              "responsetimemillis": {
-                "criteo-s2s": 0,
-                "medianet-s2s": 0,
-                "rubicon-s2s": 0,
-                "equativ-s2s": 0,
-                "unruly-s2s": 0,
-                "triplelift-s2s": 0,
-                "inmobi-s2s": 0,
-                "openx-s2s": 0
-              },
-              "tmaxrequest": 1000,
-              "prebid": {
-                "auctiontimestamp": 1797510000113
-              }
-            }
-          }
-        },
-        {
-          "url": "https://ad.360yield.com/1012/pb?gzip=1",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['ext'])",
-          "muestra": {
-            "ext": {
-              "improvedigital": {
-                "sync": [
-                  "https://dsp.360yield.com/dsp_match/275?ssp=76&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fimage2.pubmatic.com%2FAdServer%2FPug%3Fvcode%3Dbz0yJnR5cGU9MSZjb2RlPTM3MzUmdGw9MTI5NjAw%26piggybackCookie%3D%7BDSP_USER_ID%7D%0A&publisher_user_id=969c4dbe-a4fd-4eb0-8004-9b03086f81dc&publisher_dsp_id=566&publisher_call_type=redirect&publisher_redirecturl=https://na-ice.360yield.com/match"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "url": "https://direct.adsrvr.org/bid/bidder/directzcj32asn",
-          "status": 200
-        },
-        {
-          "url": "https://prebid.a-mo.net/a/c",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['r', 'x', 'am'])",
-          "muestra": {
-            "r": {},
-            "x": "_e=TVAx5veHcQDUKFe4Z4yKxKcrho0jp1qIb4TbmccPR5lOgqpthOiWYN6BgLWhF4WLLJBZ_aotc1S_qkU9cpUCl54OIHMwnnsnDY6vyVb5BG_OLhfuzZBLN5mApv8SJUCz--lmU1N-MsXql3C5_SlRbvRM0ehx6epoFSjkEeWjM4YH6kIVKkU4CjLmp2WSD_6zExBDBfCk4NBKJgTFN2l4f4VF6NveOpWSiacEOMSMGs1Y3jIvguZIgdZdT31Lu0rddxILHUbKB5MtrXbcmJeohc5LF_sr8DUVUC0WqqzLswmFp0pXX18AWOEu0YwG4nuNqyWcLSJG0V-ZrZg7xtDw5V6FnK_qbrennu98lFelVwXuiJwhfVV8pPKCw6CSYjRSLPGrz31QcxT0kbVPw2c-Bg2ylFpMjRy2HIBCLd3fA5etsQEcmjuA4-mNo-upHgIRfXPl4JzWlBF2Kn-dI4KZwGgDyWLgTTdY0RpS30lL4HgsSI2C",
-            "am": "bdf9b541-647a-475a-8f46-960fb8e42a52"
-          }
-        },
-        {
-          "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'seatbid', 'cur', 'nbr', 'ext'])",
-          "muestra": {
-            "id": "6df54e99-a963-4df1-baa0-43670088103e",
-            "seatbid": [],
-            "cur": "USD",
-            "nbr": 0,
-            "ext": {
-              "responsetimemillis": {
-                "rubicon": 88
-              },
-              "tmaxrequest": 2000,
-              "prebid": {
-                "auctiontimestamp": 1797510000113
-              }
-            }
-          }
-        },
-        {
-          "url": "https://elb.the-ozone-project.com/openrtb2/auction",
-          "status": 200,
-          "tipo_dato": "diccionario (claves: ['id', 'ext'])",
-          "muestra": {
-            "id": "52bbe284-8de9-4e77-a4e4-4c1b1eb1ad90",
-            "ext": {
-              "responsetimemillis": {
-                "rubiconiv": 121,
-                "xandriv": 47,
-                "ixiv": 64,
-                "pubmaticiv": 23,
-                "inmobiv": 73,
-                "openxiv": 14,
-                "riseiv": 27,
-                "smartiv": 50,
-                "tripleliftiv": 54,
-                "onetagiv": 65,
-                "improveiv": 73
-              },
-              "prebid": {}
-            }
-          }
+          "url": "https://edge-cs-external.venatusmedia.com/prvk/1/mevent?u=3eba5f44-dd18-4c5b-acea-f8b6973a83c3&s=1d69529a-0e06-4f73-a8aa-b5bb85a7b5ad&pi=5058&li=7520199814&ss=1280x720&vp=1280x720&g=US&dev=desktop&os=Windows%2010&b=chrome&evt=Video%20Watched%2025%25",
+          "status": 204
         }
       ],
       "elementos": [
@@ -9993,7 +9798,7 @@
         "Supporters - Dragon Ball Legends Database",
         "Spread the love!",
         "Disable Ad Block to help support the Dragon Ball Legends Database provide the content you enjoy!",
-        "00:17 / 02:37",
+        "00:18 / 02:37",
         "Skip Ad",
         "×",
         "/",
@@ -10006,7 +9811,15 @@
         "Opt out of the sale or sharing of personal information",
         "We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared previously.",
         "Dismiss",
-        "Opt out"
+        "Opt out",
+        "Video Player is loading.",
+        "Play Video",
+        "Unmute",
+        "Current Time",
+        "0:13",
+        "/",
+        "Duration",
+        "0:30"
       ]
     }
   }
